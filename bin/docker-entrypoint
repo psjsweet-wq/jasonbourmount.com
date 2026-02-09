@@ -1,3 +1,12 @@
 #!/bin/bash -e
 
+# If SECRET_KEY_BASE is not set, generate one automatically.
+# This allows the app to boot in production without credentials.yml.enc
+# or RAILS_MASTER_KEY, which is useful for PaaS deployments (Railway, Render, etc.)
+if [ -z "$SECRET_KEY_BASE" ] && [ -z "$RAILS_MASTER_KEY" ]; then
+  echo "WARNING: Neither SECRET_KEY_BASE nor RAILS_MASTER_KEY is set."
+  echo "Generating a temporary SECRET_KEY_BASE for this container..."
+  export SECRET_KEY_BASE=$(ruby -rsecurerandom -e 'puts SecureRandom.hex(64)')
+fi
+
 exec "${@}"
