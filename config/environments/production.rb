@@ -3,6 +3,11 @@ require "active_support/core_ext/integer/time"
 Rails.application.configure do
   # Settings specified here will take precedence over those in config/application.rb.
 
+  # Use SECRET_KEY_BASE environment variable directly if available.
+  # This allows PaaS deployments (Railway, Render, etc.) to work without
+  # needing RAILS_MASTER_KEY to decrypt credentials.yml.enc.
+  config.secret_key_base = ENV["SECRET_KEY_BASE"] if ENV["SECRET_KEY_BASE"].present?
+
   # Code is not reloaded between requests.
   config.enable_reloading = false
 
