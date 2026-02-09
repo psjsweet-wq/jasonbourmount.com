@@ -1,0 +1,195 @@
+<% meta_title t("meta.home.title") %>
+<% meta_description t("meta.home.description") %>
+
+<% content_for :head do %>
+  <link rel="preload" as="image" href="<%= asset_path('hero-bg2.jpg') %>">
+<% end %>
+
+<div data-controller="scroll-animation">
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 1 — HERO (full viewport)
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="relative min-h-screen flex items-center justify-center bg-navy overflow-hidden">
+  <%= image_tag "hero-bg2.jpg",
+      alt: "",
+      class: "absolute inset-0 w-full h-full object-cover",
+      loading: "eager",
+      decoding: "async",
+      fetchpriority: "high",
+      aria: { hidden: true } %>
+  <div class="absolute inset-0 bg-gradient-to-b from-black/50 to-navy/85"></div>
+  <div class="relative z-10 max-w-[1200px] mx-auto px-4 sm:px-6 text-center">
+    <h1 class="text-4xl md:text-5xl lg:text-[48px] font-bold text-white leading-tight mb-6">
+      <%= t("home.hero.title") %>
+    </h1>
+    <p class="text-lg md:text-xl text-white/80 max-w-3xl mx-auto mb-10">
+      <%= t("home.hero.subtitle") %>
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <%= link_to t("home.hero.cta_products"), products_path, class: "btn-primary text-lg" %>
+      <%= link_to t("home.hero.cta_contact"), contact_path, class: "btn-outline text-lg" %>
+    </div>
+  </div>
+  <%# Scroll arrow %>
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+    <svg class="w-8 h-8 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+    </svg>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 2 — COMPANY INTRO
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="py-20 lg:py-24 bg-white">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-[55%_45%] gap-12 items-center"
+         data-scroll-animation-target="item">
+      <div>
+        <span class="text-ice-blue font-semibold text-sm uppercase tracking-wider mb-3 block">
+          <%= t("home.intro.label") %>
+        </span>
+        <h2 class="section-title"><%= t("home.intro.title") %></h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          <%= t("home.intro.paragraph_1") %>
+        </p>
+        <p class="text-gray-600 leading-relaxed">
+          <%= t("home.intro.paragraph_2") %>
+        </p>
+      </div>
+      <%= image_tag "about-intro.jpg",
+          alt: "Jason Bourmount — LNG cryogenic equipment",
+          class: "aspect-[4/3] w-full object-cover rounded-xl",
+          loading: "lazy" %>
+    </div>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 3 — BRAND PARTNERS
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="py-20 lg:py-24 bg-light-gray">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <div class="text-center mb-12" data-scroll-animation-target="item">
+      <h2 class="section-title"><%= t("home.partners.title") %></h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8" data-scroll-animation-target="item">
+      <%# Vanzetti Card %>
+      <div class="card p-8 hover:-translate-y-1 transition-all duration-300">
+        <div class="w-full h-16 flex items-center justify-center mb-6">
+          <%= image_tag "vanzetti-logo3.png", alt: "Vanzetti Engineering", class: "h-12 w-auto", loading: "lazy" %>
+        </div>
+        <span class="text-ice-blue text-sm font-semibold uppercase tracking-wider">
+          <%= t("home.partners.vanzetti.category") %>
+        </span>
+        <h3 class="text-xl font-bold text-navy mt-2 mb-3">Vanzetti Engineering</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">
+          <%= t("home.partners.vanzetti.description") %>
+        </p>
+        <%= link_to products_vanzetti_path, class: "text-ice-blue font-semibold text-sm hover:underline inline-flex items-center gap-1" do %>
+          <%= t("home.partners.explore") %> →
+        <% end %>
+      </div>
+      <%# MannTek Card %>
+      <div class="card p-8 hover:-translate-y-1 transition-all duration-300">
+        <div class="w-full h-16 flex items-center justify-center mb-6">
+          <%= image_tag "manntek-logo.png", alt: "MannTek", class: "h-12 w-auto", loading: "lazy" %>
+        </div>
+        <span class="text-ice-blue text-sm font-semibold uppercase tracking-wider">
+          <%= t("home.partners.manntek.category") %>
+        </span>
+        <h3 class="text-xl font-bold text-navy mt-2 mb-3">MannTek</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">
+          <%= t("home.partners.manntek.description") %>
+        </p>
+        <%= link_to products_manntek_path, class: "text-ice-blue font-semibold text-sm hover:underline inline-flex items-center gap-1" do %>
+          <%= t("home.partners.explore") %> →
+        <% end %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 4 — KEY NUMBERS
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="py-20 lg:py-24 bg-navy">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center" data-scroll-animation-target="item">
+      <div>
+        <p class="text-4xl lg:text-5xl font-bold text-white mb-2"
+           data-controller="counter"
+           data-counter-target-value="8"
+           data-counter-suffix-value="+">0</p>
+        <p class="text-white/60 text-sm"><%= t("home.numbers.service") %></p>
+      </div>
+      <div>
+        <p class="text-4xl lg:text-5xl font-bold text-white mb-2"
+           data-controller="counter"
+           data-counter-target-value="200"
+           data-counter-suffix-value="+">0</p>
+        <p class="text-white/60 text-sm"><%= t("home.numbers.vessels") %></p>
+      </div>
+      <div>
+        <p class="text-4xl lg:text-5xl font-bold text-white mb-2"
+           data-controller="counter"
+           data-counter-target-value="35000"
+           data-counter-suffix-value="+">0</p>
+        <p class="text-white/60 text-sm"><%= t("home.numbers.transfers") %></p>
+      </div>
+      <div>
+        <p class="text-4xl lg:text-5xl font-bold text-white mb-2"
+           data-controller="counter"
+           data-counter-target-value="30"
+           data-counter-suffix-value="+">0</p>
+        <p class="text-white/60 text-sm"><%= t("home.numbers.countries") %></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 5 — SERVICES OVERVIEW
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="py-20 lg:py-24 bg-white">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <div class="text-center mb-12" data-scroll-animation-target="item">
+      <h2 class="section-title"><%= t("home.services.title") %></h2>
+      <p class="text-gray-600 max-w-2xl mx-auto"><%= t("home.services.subtitle") %></p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" data-scroll-animation-target="item">
+      <% %w[sales installation commissioning after_sales].each do |service| %>
+        <div class="card p-6 hover:-translate-y-1 transition-all duration-300">
+          <div class="w-12 h-12 bg-teal/10 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <% case service %>
+              <% when "sales" %>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 100 4 2 2 0 000-4z"/>
+              <% when "installation" %>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+              <% when "commissioning" %>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              <% when "after_sales" %>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
+              <% end %>
+            </svg>
+          </div>
+          <h3 class="font-bold text-navy mb-2"><%= t("home.services.#{service}.title") %></h3>
+          <p class="text-gray-600 text-sm leading-relaxed mb-3"><%= t("home.services.#{service}.description") %></p>
+          <%= link_to services_path, class: "text-ice-blue font-semibold text-sm hover:underline inline-flex items-center gap-1" do %>
+            <%= t("home.services.learn_more") %> →
+          <% end %>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 6 — CTA BANNER
+    ═══════════════════════════════════════════════════════════════ %>
+<%= render "shared/cta_banner" %>
+
+</div>

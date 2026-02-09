@@ -1,0 +1,95 @@
+<% meta_title t("meta.products.title") %>
+<% meta_description t("meta.products.description") %>
+
+<div data-controller="scroll-animation">
+
+<%# ═══════════════════════════════════════════════════════════════
+    PAGE HERO
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="relative bg-gradient-to-br from-navy via-navy-light to-navy py-24 lg:py-32">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <nav class="text-sm text-white/50 mb-6" aria-label="Breadcrumb">
+      <%= link_to t("breadcrumb.home"), root_path, class: "hover:text-white" %> /
+      <span class="text-white/80"><%= t("breadcrumb.products") %></span>
+    </nav>
+    <h1 class="text-4xl lg:text-5xl font-bold text-white"><%= t("nav.products") %></h1>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    BRAND SPLIT
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="grid grid-cols-1 md:grid-cols-2" data-scroll-animation-target="item">
+  <%# Vanzetti (navy) %>
+  <div class="bg-navy p-10 lg:p-16 flex flex-col justify-center">
+    <div class="self-start mb-6">
+      <%= image_tag "vanzetti-logo3.png", alt: "Vanzetti Engineering", class: "h-10 w-auto brightness-0 invert" %>
+    </div>
+    <span class="text-ice-blue text-xs font-semibold uppercase tracking-widest mb-2"><%= t("products.vanzetti.category") %></span>
+    <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Vanzetti Engineering</h2>
+    <p class="text-white/70 text-sm leading-relaxed mb-6"><%= t("products.vanzetti.description") %></p>
+    <%= link_to t("products.explore_products"), products_vanzetti_path, class: "btn-primary self-start" %>
+  </div>
+  <%# MannTek (ice blue) %>
+  <div class="bg-ice-blue p-10 lg:p-16 flex flex-col justify-center">
+    <div class="self-start mb-6">
+      <%= image_tag "manntek-logo.png", alt: "MannTek", class: "h-10 w-auto brightness-0 invert" %>
+    </div>
+    <span class="text-white/80 text-xs font-semibold uppercase tracking-widest mb-2"><%= t("products.manntek.category") %></span>
+    <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">MannTek</h2>
+    <p class="text-white/70 text-sm leading-relaxed mb-6"><%= t("products.manntek.description") %></p>
+    <%= link_to t("products.explore_products"), products_manntek_path, class: "btn-outline self-start" %>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    PRODUCT LINEUP
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="py-20 lg:py-24 bg-white">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <h2 class="section-title text-center mb-12" data-scroll-animation-target="item"><%= t("products.lineup.title") %></h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12" data-scroll-animation-target="item">
+      <%# Vanzetti Column %>
+      <div>
+        <h3 class="text-lg font-bold text-navy mb-6 flex items-center gap-2">
+          <span class="w-2 h-2 bg-teal rounded-full"></span>
+          Vanzetti Engineering
+        </h3>
+        <ul class="space-y-4">
+          <% @vanzetti_products.each do |product| %>
+            <li class="flex items-start gap-3">
+              <span class="w-2 h-2 bg-teal rounded-full mt-2 shrink-0"></span>
+              <div>
+                <p class="font-semibold text-navy"><%= product["name"] %></p>
+                <p class="text-sm text-gray-500"><%= product_text(product, "category") %></p>
+              </div>
+            </li>
+          <% end %>
+        </ul>
+      </div>
+      <%# MannTek Column %>
+      <div>
+        <h3 class="text-lg font-bold text-navy mb-6 flex items-center gap-2">
+          <span class="w-2 h-2 bg-ice-blue rounded-full"></span>
+          MannTek
+        </h3>
+        <ul class="space-y-4">
+          <% @manntek_products.each do |product| %>
+            <li class="flex items-start gap-3">
+              <span class="w-2 h-2 bg-ice-blue rounded-full mt-2 shrink-0"></span>
+              <div>
+                <p class="font-semibold text-navy"><%= product["name"] %></p>
+                <p class="text-sm text-gray-500"><%= product_text(product, "category") %></p>
+              </div>
+            </li>
+          <% end %>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# CTA %>
+<%= render "shared/cta_banner" %>
+
+</div>

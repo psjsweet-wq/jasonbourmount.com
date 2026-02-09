@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="<%= I18n.locale == :kr ? 'ko' : 'en' %>">
+  <head>
+    <meta charset="utf-8">
+    <title><%= content_for?(:title) ? content_for(:title) : t("meta.default.title") %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Jason Bourmount">
+    <meta name="mobile-web-app-capable" content="yes">
+    <% if content_for?(:meta_description) %>
+      <meta name="description" content="<%= content_for(:meta_description) %>">
+    <% else %>
+      <meta name="description" content="<%= t("meta.default.description") %>">
+    <% end %>
+
+    <%# Open Graph %>
+    <meta property="og:title" content="<%= content_for?(:meta_title) ? content_for(:meta_title) : t("meta.default.title") %>">
+    <meta property="og:description" content="<%= content_for?(:meta_description) ? content_for(:meta_description) : t("meta.default.og_description") %>">
+    <meta property="og:type" content="<%= content_for?(:og_type) ? content_for(:og_type) : 'website' %>">
+    <meta property="og:locale" content="<%= I18n.locale == :kr ? 'ko_KR' : 'en_US' %>">
+    <meta property="og:site_name" content="Jason Bourmount">
+
+    <%# Canonical + hreflang %>
+    <link rel="canonical" href="<%= request.original_url.split('?').first %>">
+    <link rel="alternate" hreflang="en" href="<%= url_for(locale: :en) %>">
+    <link rel="alternate" hreflang="ko" href="<%= url_for(locale: :kr) %>">
+
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body class="font-sans text-gray-800 antialiased">
+    <%# Skip navigation link for accessibility %>
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-navy focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg focus:text-sm focus:font-medium">
+      <%= t("accessibility.skip_to_content") %>
+    </a>
+
+    <%= render "shared/header" %>
+
+    <main id="main-content">
+      <%= yield %>
+    </main>
+
+    <%= render "shared/footer" %>
+  </body>
+</html>

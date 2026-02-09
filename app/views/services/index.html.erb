@@ -1,0 +1,152 @@
+<% meta_title t("meta.services.title") %>
+<% meta_description t("meta.services.description") %>
+
+<div data-controller="scroll-animation anchor-nav" data-anchor-nav-offset-value="120">
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 1 — PAGE HERO
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="relative bg-gradient-to-br from-navy via-navy-light to-navy py-28 lg:py-36">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <nav class="text-sm text-white/50 mb-6" aria-label="Breadcrumb">
+      <%= link_to t("breadcrumb.home"), root_path, class: "hover:text-white" %> /
+      <span class="text-white/80"><%= t("breadcrumb.services") %></span>
+    </nav>
+    <h1 class="text-4xl lg:text-5xl font-bold text-white mb-4"><%= t("nav.services") %></h1>
+    <p class="text-lg text-white/70 max-w-2xl"><%= t("services.hero_subtitle") %></p>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 2 — ANCHOR NAVIGATION
+    ═══════════════════════════════════════════════════════════════ %>
+<nav class="sticky top-[70px] z-40 bg-white border-b border-gray-200 shadow-sm">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6 flex gap-8 overflow-x-auto">
+    <a href="#policy"
+       data-anchor-nav-target="link"
+       data-action="click->anchor-nav#scrollTo"
+       class="py-4 text-sm font-medium whitespace-nowrap border-b-2 border-ice-blue text-ice-blue transition-colors">
+      <%= t("services.anchors.policy") %>
+    </a>
+    <a href="#fields"
+       data-anchor-nav-target="link"
+       data-action="click->anchor-nav#scrollTo"
+       class="py-4 text-sm font-medium whitespace-nowrap text-gray-500 hover:text-gray-700 transition-colors">
+      <%= t("services.anchors.fields") %>
+    </a>
+    <a href="#process"
+       data-anchor-nav-target="link"
+       data-action="click->anchor-nav#scrollTo"
+       class="py-4 text-sm font-medium whitespace-nowrap text-gray-500 hover:text-gray-700 transition-colors">
+      <%= t("services.anchors.process") %>
+    </a>
+  </div>
+</nav>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 3 — POLICY / SUPERIORITY
+    ═══════════════════════════════════════════════════════════════ %>
+<section id="policy" data-anchor-nav-target="section" class="py-20 lg:py-24 bg-white">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <div class="text-center mb-16" data-scroll-animation-target="item">
+      <h2 class="section-title"><%= t("services.policy.title") %></h2>
+      <p class="text-gray-600 max-w-2xl mx-auto"><%= t("services.policy.subtitle") %></p>
+    </div>
+    <div class="space-y-12" data-scroll-animation-target="item">
+      <% %w[partnerships support track_record expertise].each_with_index do |item, i| %>
+        <div class="flex gap-8 items-start">
+          <span class="text-5xl font-bold text-ice-blue/30 shrink-0 w-16 text-right">
+            <%= "%02d" % (i + 1) %>
+          </span>
+          <div>
+            <h3 class="text-xl font-bold text-navy mb-2"><%= t("services.policy.items.#{item}.title") %></h3>
+            <p class="text-gray-600 leading-relaxed"><%= t("services.policy.items.#{item}.description") %></p>
+          </div>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 4 — SERVICE TYPES
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="py-20 lg:py-24 bg-light-gray">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8" data-scroll-animation-target="item">
+      <% %w[project_based ongoing].each do |type| %>
+        <div class="bg-white rounded-xl p-8 border border-gray-100">
+          <h3 class="text-xl font-bold text-navy mb-3"><%= t("services.types.#{type}.title") %></h3>
+          <p class="text-gray-600 leading-relaxed"><%= t("services.types.#{type}.description") %></p>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 5 — SERVICE FIELDS
+    ═══════════════════════════════════════════════════════════════ %>
+<section id="fields" data-anchor-nav-target="section" class="py-20 lg:py-24 bg-white">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <h2 class="section-title text-center mb-12" data-scroll-animation-target="item"><%= t("services.fields.title") %></h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" data-scroll-animation-target="item">
+      <% %w[sales installation commissioning after_sales pmo training].each do |field| %>
+        <div class="bg-white border border-gray-100 rounded-xl p-6 border-l-4 border-l-teal hover:shadow-lg transition-shadow duration-300">
+          <div class="w-10 h-10 bg-teal/10 rounded-lg flex items-center justify-center mb-3">
+            <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <% case field %>
+              <% when "sales" %>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 100 4 2 2 0 000-4z"/>
+              <% when "installation" %>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+              <% when "commissioning" %>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              <% when "after_sales" %>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
+              <% when "pmo" %>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+              <% when "training" %>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+              <% end %>
+            </svg>
+          </div>
+          <h3 class="font-bold text-navy mb-2"><%= t("services.fields.#{field}.title") %></h3>
+          <p class="text-gray-600 text-sm leading-relaxed"><%= t("services.fields.#{field}.description") %></p>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 6 — PROCESS FLOW
+    ═══════════════════════════════════════════════════════════════ %>
+<section id="process" data-anchor-nav-target="section" class="py-20 lg:py-24 bg-light-gray">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <h2 class="section-title text-center mb-16" data-scroll-animation-target="item"><%= t("services.process.title") %></h2>
+    <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 md:gap-0" data-scroll-animation-target="item">
+      <% steps = %w[inquiry consultation supply installation commissioning sea_trial warranty maintenance] %>
+      <% steps.each_with_index do |step, i| %>
+        <div class="flex md:flex-col items-center gap-3 md:gap-2 text-center group">
+          <div class="w-12 h-12 rounded-full bg-white border-2 border-teal flex items-center justify-center text-teal font-bold text-sm group-hover:bg-teal group-hover:text-white transition-colors duration-300 shrink-0">
+            <%= i + 1 %>
+          </div>
+          <p class="text-xs font-medium text-navy whitespace-nowrap"><%= t("services.process.steps.#{step}") %></p>
+        </div>
+        <% if i < steps.size - 1 %>
+          <div class="hidden md:block flex-1 h-0.5 bg-teal/30 mx-1"></div>
+          <div class="block md:hidden w-0.5 h-6 bg-teal/30 ml-6"></div>
+        <% end %>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 7 — CTA
+    ═══════════════════════════════════════════════════════════════ %>
+<%= render "shared/cta_banner" %>
+
+</div>

@@ -1,0 +1,162 @@
+products:
+  - id: artika
+    name: "ARTIKA Series"
+    category:
+      en: "Submerged Centrifugal Pumps"
+      kr: "수중 원심 펌프"
+    type:
+      en: "FGSS Main/Booster Pump"
+      kr: "FGSS 메인/부스터 펌프"
+    summary:
+      en: "High-efficiency submerged centrifugal pumps designed for LNG fuel gas supply systems. Proven performance in marine FGSS applications with flow rates from 10 to 546 m³/h."
+      kr: "LNG 연료가스 공급 시스템용 고효율 수중 원심 펌프. 10~546 m³/h의 유량으로 해양 FGSS 분야에서 검증된 성능."
+    specs:
+      flow_rate: "10-546 m³/h"
+      application: "FGSS"
+    features:
+      en:
+        - "Wide flow range for various vessel sizes"
+        - "Hermetically sealed motor for safety"
+        - "Low NPSH requirements"
+        - "Compact design for tank installation"
+      kr:
+        - "다양한 선박 크기에 맞는 광범위한 유량"
+        - "안전을 위한 밀폐형 모터"
+        - "낮은 NPSH 요구"
+        - "탱크 설치에 적합한 컴팩트 설계"
+    image: "artika.jpg"
+
+  - id: vt3
+    name: "VT-3 Series"
+    category:
+      en: "High-Pressure Reciprocating Pumps"
+      kr: "고압 왕복동 펌프"
+    type:
+      en: "ME-GI Engine Fuel Pump"
+      kr: "ME-GI 엔진 연료 펌프"
+    summary:
+      en: "High-pressure reciprocating pumps delivering 300-360 bar for ME-GI dual-fuel engine applications. Industry-leading reliability for high-pressure LNG injection systems."
+      kr: "ME-GI 이중연료 엔진용 300~360 bar 고압 왕복동 펌프. 고압 LNG 분사 시스템에서 업계 최고의 신뢰성."
+    specs:
+      pressure: "300-360 bar"
+      application: "ME-GI"
+    features:
+      en:
+        - "Ultra-high pressure capability"
+        - "Designed for ME-GI engine requirements"
+        - "Long service intervals"
+        - "Proven marine track record"
+      kr:
+        - "초고압 성능"
+        - "ME-GI 엔진 요구사항에 맞춘 설계"
+        - "긴 서비스 주기"
+        - "검증된 해양 실적"
+    image: "vt3.jpg"
+
+  - id: esk_imo
+    name: "ESK-IMO Series"
+    category:
+      en: "Retractable Submerged Pumps"
+      kr: "인출식 수중 펌프"
+    type:
+      en: "LNG Bunkering Pump"
+      kr: "LNG 벙커링 펌프"
+    summary:
+      en: "Retractable submerged pumps specifically designed for LNG bunkering operations. Easy maintenance with retractable design allowing pump removal without tank entry."
+      kr: "LNG 벙커링 작업을 위해 특별히 설계된 인출식 수중 펌프. 탱크 진입 없이 펌프 제거가 가능한 인출식 설계로 간편한 유지보수."
+    specs:
+      application: "LNG Bunkering"
+      design: "Retractable"
+    features:
+      en:
+        - "Retractable design for easy maintenance"
+        - "No tank entry required for service"
+        - "Optimized for bunkering operations"
+        - "IMO compliant design"
+      kr:
+        - "간편한 유지보수를 위한 인출식 설계"
+        - "서비스 시 탱크 진입 불필요"
+        - "벙커링 운전에 최적화"
+        - "IMO 규정 준수 설계"
+    image: "esk_imo.jpg"
+
+  - id: dsm
+    name: "DSM Series"
+    category:
+      en: "Centrifugal Transfer Pumps"
+      kr: "원심 이송 펌프"
+    type:
+      en: "LNG Transfer Pump"
+      kr: "LNG 이송 펌프"
+    summary:
+      en: "Centrifugal pumps designed for efficient LNG transfer operations. Reliable performance for ship-to-ship and terminal-to-ship LNG transfer applications."
+      kr: "효율적인 LNG 이송 작업을 위해 설계된 원심 펌프. Ship-to-Ship 및 터미널-선박 간 LNG 이송에서 안정적인 성능."
+    specs:
+      application: "LNG Transfer"
+      type: "Centrifugal"
+    features:
+      en:
+        - "High efficiency for transfer operations"
+        - "Designed for continuous operation"
+        - "Low vibration and noise"
+        - "Compatible with various LNG grades"
+      kr:
+        - "이송 운전에서의 높은 효율"
+        - "연속 운전에 적합한 설계"
+        - "낮은 진동 및 소음"
+        - "다양한 LNG 등급 호환"
+    image: "dsm.jpg"
+
+  - id: sgm
+    name: "SGM Series"
+    category:
+      en: "Submerged Motor Pumps"
+      kr: "수중 모터 펌프"
+    type:
+      en: "Industrial Cryogenic Pump"
+      kr: "산업용 극저온 펌프"
+    summary:
+      en: "Submerged motor pumps for industrial cryogenic applications. Versatile design suitable for LNG, LPG, and other cryogenic fluid handling."
+      kr: "산업용 극저온 애플리케이션을 위한 수중 모터 펌프. LNG, LPG 및 기타 극저온 유체 처리에 적합한 다목적 설계."
+    specs:
+      application: "Industrial"
+      type: "Submerged Motor"
+    features:
+      en:
+        - "Versatile industrial applications"
+        - "Multiple cryogenic fluid compatible"
+        - "Robust construction"
+        - "Low maintenance requirements"
+      kr:
+        - "다양한 산업 분야 적용"
+        - "여러 극저온 유체 호환"
+        - "견고한 구조"
+        - "낮은 유지보수 요구"
+    image: "sgm.jpg"
+
+  - id: vt1_hph
+    name: "VT-1/VT-100/HPH Series"
+    category:
+      en: "Reciprocating Pumps"
+      kr: "왕복동 펌프"
+    type:
+      en: "Industrial / Cylinder Filling Pump"
+      kr: "산업용 / 실린더 충전 펌프"
+    summary:
+      en: "Reciprocating pumps for industrial applications and cylinder filling. Reliable performance for gas plants, distribution centers, and cylinder filling stations."
+      kr: "산업용 및 실린더 충전을 위한 왕복동 펌프. 가스 플랜트, 유통 센터 및 실린더 충전소에서 안정적인 성능."
+    specs:
+      application: "Industrial/Cylinder Filling"
+      type: "Reciprocating"
+    features:
+      en:
+        - "Suitable for gas plant operations"
+        - "Cylinder filling station compatible"
+        - "Adjustable flow rates"
+        - "Long operational life"
+      kr:
+        - "가스 플랜트 운전에 적합"
+        - "실린더 충전소 호환"
+        - "조절 가능한 유량"
+        - "긴 수명"
+    image: "vt1_hph.jpg"

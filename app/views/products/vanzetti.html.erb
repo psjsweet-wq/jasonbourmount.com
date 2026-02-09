@@ -1,0 +1,72 @@
+<% meta_title t("meta.vanzetti.title") %>
+<% meta_description t("meta.vanzetti.description") %>
+
+<div data-controller="scroll-animation">
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 1 — PAGE HERO
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="relative bg-gradient-to-br from-navy via-navy-light to-navy py-24 lg:py-32">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <nav class="text-sm text-white/50 mb-6" aria-label="Breadcrumb">
+      <%= link_to t("breadcrumb.home"), root_path, class: "hover:text-white" %> /
+      <%= link_to t("breadcrumb.products"), products_path, class: "hover:text-white" %> /
+      <span class="text-white/80"><%= t("breadcrumb.vanzetti") %></span>
+    </nav>
+    <div class="mb-4">
+      <%= image_tag "vanzetti-logo3.png", alt: "Vanzetti Engineering", class: "h-8 w-auto brightness-0 invert" %>
+    </div>
+    <h1 class="text-4xl lg:text-5xl font-bold text-white mb-3"><%= t("products.vanzetti.category") %></h1>
+    <p class="text-lg text-white/70"><%= t("products.vanzetti.hero_subtitle") %></p>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 2 — BRAND OVERVIEW
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="py-20 lg:py-24 bg-white">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-[60%_40%] gap-12 items-center" data-scroll-animation-target="item">
+      <div>
+        <h2 class="section-title mb-6">Vanzetti Engineering</h2>
+        <p class="text-gray-600 leading-relaxed mb-6"><%= t("products.vanzetti.overview") %></p>
+        <div class="flex flex-wrap gap-3">
+          <% %w[est marine asia cagr].each do |badge| %>
+            <span class="px-3 py-1.5 bg-ice-blue/10 text-ice-blue text-xs font-semibold rounded-full">
+              <%= t("products.vanzetti.badges.#{badge}") %>
+            </span>
+          <% end %>
+        </div>
+      </div>
+      <div class="aspect-[4/3] bg-gray-200 rounded-xl flex items-center justify-center text-gray-400 text-sm">
+        Image Placeholder
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 3 — PRODUCT GRID
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="py-20 lg:py-24 bg-light-gray">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <h2 class="section-title text-center mb-12" data-scroll-animation-target="item"><%= t("products.lineup.title") %></h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" data-scroll-animation-target="item">
+      <% @products.each do |product| %>
+        <%= render "shared/product_card", product: product %>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    SECTION 4 — CTA
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="bg-navy py-16 lg:py-20">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6 text-center">
+    <h2 class="text-2xl lg:text-3xl font-bold text-white mb-6"><%= t("products.cta_pump") %></h2>
+    <%= link_to t("nav.contact_us"), contact_path, class: "btn-primary" %>
+  </div>
+</section>
+
+</div>

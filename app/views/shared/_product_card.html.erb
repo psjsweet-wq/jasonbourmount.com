@@ -1,0 +1,16 @@
+<%# Expects local: product (Hash from YAML) %>
+<div class="card group">
+  <div class="aspect-[16/10] bg-gray-200 overflow-hidden">
+    <div class="w-full h-full flex items-center justify-center text-gray-400 text-sm">
+      <%= product["name"] %>
+    </div>
+  </div>
+  <div class="p-5">
+    <span class="inline-block px-2 py-1 text-xs font-medium bg-ice-blue/10 text-ice-blue rounded-full mb-2">
+      <%= product_text(product, "category") %>
+    </span>
+    <h3 class="font-bold text-navy text-lg mb-1"><%= product["name"] %></h3>
+    <p class="text-sm text-gray-500 mb-2"><%= product_text(product, "type") %></p>
+    <p class="text-sm text-gray-600 line-clamp-3"><%= product_text(product, "summary") %></p>
+  </div>
+</div>

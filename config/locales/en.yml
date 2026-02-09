@@ -1,0 +1,314 @@
+en:
+  accessibility:
+    skip_to_content: "Skip to main content"
+  meta:
+    default:
+      title: "Jason Bourmount — LNG Cryogenic Partner in Asia"
+      description: "Jason Bourmount is the exclusive agent for Vanzetti Engineering and MannTek in Korea and Japan. Cryogenic pumps, LNG transfer systems, and full-cycle project support."
+      og_description: "Exclusive agent for Vanzetti Engineering and MannTek in Korea and Japan."
+    home:
+      title: "LNG Cryogenic Partner in Asia"
+      description: "Jason Bourmount is the exclusive agent for Vanzetti Engineering and MannTek in Korea and Japan. Cryogenic pumps, LNG transfer systems, and full-cycle project support."
+    about:
+      title: "About Us"
+      description: "Learn about Jason Bourmount — exclusive representative of Vanzetti Engineering and MannTek for cryogenic pumps and LNG transfer systems in Korea and Japan."
+    products:
+      title: "Products"
+      description: "Explore our range of cryogenic pumps by Vanzetti Engineering and LNG transfer systems by MannTek for marine FGSS, bunkering, and industrial applications."
+    vanzetti:
+      title: "Vanzetti Engineering — Cryogenic Pumps"
+      description: "Vanzetti Engineering cryogenic pumps for LNG marine FGSS, bunkering, and industrial applications. ARTIKA, VT-3, ESK-IMO, DSM, SGM series."
+    manntek:
+      title: "MannTek — LNG Transfer Systems"
+      description: "MannTek LNG transfer systems — dry disconnect couplings, emergency release systems, and complete transfer solutions. SIL2 certified, ISO 21593 compliant."
+    services:
+      title: "Services"
+      description: "Full-cycle LNG cryogenic project support — sales, installation, commissioning, sea trial, after-sales maintenance, and technical training."
+    contact:
+      title: "Contact"
+      description: "Get in touch with Jason Bourmount for LNG cryogenic equipment inquiries, service requests, or technical support."
+  nav:
+    about: "About"
+    products: "Products"
+    services: "Services"
+    contact: "Contact"
+    contact_us: "Contact Us"
+  footer:
+    tagline_1: "Your Trusted LNG Cryogenic"
+    tagline_2: "Partner in Asia"
+    company: "Company"
+    products_title: "Products"
+    vanzetti: "Vanzetti Engineering"
+    manntek: "MannTek"
+    contact_info: "Contact"
+    email: "account@jasonbourmount.com"
+    phone: "+82-51-782-1207"
+    mobile: "+82-10-4321-1207"
+    copyright: "© 2026 Jason Bourmount. All rights reserved."
+  breadcrumb:
+    home: "Home"
+    about: "About"
+    products: "Products"
+    vanzetti: "Vanzetti Engineering"
+    manntek: "MannTek"
+    services: "Services"
+    contact: "Contact"
+  cta:
+    title: "Ready to discuss your next LNG project?"
+    subtitle: "Contact us to discuss your LNG cryogenic equipment needs."
+  home:
+    hero:
+      title: "Your Trusted LNG Cryogenic Partner in Asia"
+      subtitle: "Exclusive agent for Vanzetti Engineering & MannTek in Korea and Japan"
+      cta_products: "Explore Products"
+      cta_contact: "Contact Us"
+    intro:
+      label: "Who We Are"
+      title: "Bridging European Technology with Asian Maritime Industry"
+      paragraph_1: "Jason Bourmount is the exclusive representative of Vanzetti Engineering and MannTek in Korea and Japan. We specialize in providing world-class cryogenic pumps and LNG transfer systems for the maritime and industrial sectors."
+      paragraph_2: "With deep expertise in LNG fuel gas supply systems (FGSS) and bunkering infrastructure, we serve as the critical link between European OEM technology and the rapidly growing Asian LNG market."
+    partners:
+      title: "Our Principals"
+      explore: "Explore Products"
+      vanzetti:
+        category: "Cryogenic Pumps"
+        description: "Italian engineering excellence since 1984. Submerged and reciprocating cryogenic pumps for LNG marine FGSS, bunkering, and industrial applications."
+      manntek:
+        category: "LNG Transfer Systems"
+        description: "Swedish precision since 1977. Dry disconnect couplings, emergency release systems, and complete LNG transfer solutions with 35,000+ successful operations."
+    numbers:
+      service: "Years of Service"
+      vessels: "Vessel Projects Delivered"
+      transfers: "LNG Transfers Completed"
+      countries: "Countries Covered"
+    services:
+      title: "Our Services"
+      subtitle: "Full-cycle support from equipment selection to ongoing maintenance"
+      learn_more: "Learn More"
+      sales:
+        title: "Sales & Supply"
+        description: "Equipment selection consulting, quotation, and supply of cryogenic pumps and LNG transfer systems."
+      installation:
+        title: "Installation"
+        description: "On-site installation supervision and technical support for all equipment delivered."
+      commissioning:
+        title: "Commissioning & Sea Trial"
+        description: "Complete commissioning support and sea trial assistance for marine applications."
+      after_sales:
+        title: "After-Sales & Maintenance"
+        description: "Spare parts supply, preventive maintenance, and 24/7 technical support."
+  products:
+    explore_products: "Explore Products"
+    lineup:
+      title: "Product Lineup"
+    vanzetti:
+      category: "CRYOGENIC PUMPS"
+      description: "Italian engineering excellence since 1984. Submerged and reciprocating cryogenic pumps for marine FGSS, LNG bunkering, and industrial cryogenic applications."
+      hero_subtitle: "40+ years of Italian engineering excellence"
+      overview: "Vanzetti Engineering has been at the forefront of cryogenic pump technology since 1984. With over 70% of revenue from marine applications and 75% of business in Asia-Pacific, Vanzetti is the trusted choice for LNG FGSS and bunkering systems."
+      badges:
+        est: "Est. 1984"
+        marine: "Marine Revenue 70%"
+        asia: "Asia-Pacific 75%"
+        cagr: "CAGR +30%"
+    manntek:
+      category: "LNG TRANSFER SYSTEMS"
+      description: "Swedish precision since 1977. Dry disconnect couplings, emergency release systems, and complete LNG transfer solutions with over 35,000 successful operations worldwide."
+      hero_subtitle: "35,000+ successful LNG transfers"
+      overview: "MannTek has led the LNG transfer industry since 1977 with nitrogen-based systems that eliminate hydraulic risks. SIL2 certified and ISO 21593 compliant, MannTek systems are the global standard for safe LNG transfer operations."
+      badges:
+        sil2: "SIL2 Certified"
+        iso: "ISO 21593"
+        transfers: "35,000+ Transfers"
+        zero_risk: "Zero Hydraulic Risk"
+      why_title: "Why MannTek?"
+      differentiators:
+        nitrogen:
+          title: "Nitrogen-Based System"
+          description: "Eliminates hydraulic fluid risks with clean nitrogen-powered actuation for enhanced safety and environmental protection."
+        sil2:
+          title: "SIL2 Certified"
+          description: "Meets the highest functional safety standards, ensuring reliable emergency response in all operating conditions."
+        iso:
+          title: "ISO 21593 Compliant"
+          description: "Full compliance with international LNG transfer coupling standards for global project compatibility."
+        capex:
+          title: "Reduced CAPEX/OPEX"
+          description: "Lower total cost of ownership through simplified maintenance, longer service intervals, and reduced spare parts inventory."
+      references_title: "Proven Track Record"
+      references:
+        viking_grace:
+          name: "Viking Grace"
+          result: "First LNG-powered passenger ferry in the world"
+        kairos:
+          name: "Kairos"
+          result: "Europe's first LNG bunker vessel"
+        isla_bella:
+          name: "Isla Bella"
+          result: "First LNG-powered containership in the Americas"
+    cta_pump: "Need help selecting the right pump?"
+    cta_transfer: "Need help with your LNG transfer project?"
+  services:
+    hero_subtitle: "Full-cycle support from equipment selection to ongoing maintenance"
+    anchors:
+      policy: "Policy / Superiority"
+      fields: "Service Fields"
+      process: "Our Process"
+    policy:
+      title: "Our Policy & Superiority"
+      subtitle: "What sets Jason Bourmount apart as your LNG cryogenic partner"
+      items:
+        partnerships:
+          title: "World-Class OEM Partnerships"
+          description: "As the exclusive agent for Vanzetti Engineering and MannTek, we provide direct access to two of the world's leading cryogenic equipment manufacturers with decades of proven excellence."
+        support:
+          title: "Full-Cycle Project Support"
+          description: "From initial equipment selection and engineering consultation through installation, commissioning, sea trials, and ongoing maintenance — we support every phase of your project."
+        track_record:
+          title: "Proven Track Record"
+          description: "With involvement in over 200 vessel projects and 35,000+ successful LNG transfers, our team brings unmatched experience to every engagement."
+        expertise:
+          title: "Local Expertise, Global Standards"
+          description: "Deep understanding of Korean and Japanese maritime regulations combined with European engineering standards ensures seamless project execution across borders."
+    types:
+      project_based:
+        title: "Project-Based Support"
+        description: "Comprehensive support for newbuild and retrofit projects, including equipment selection, supply, installation supervision, commissioning, and sea trial assistance. We work alongside shipyards and owners to ensure successful project delivery."
+      ongoing:
+        title: "Ongoing Partnership"
+        description: "Long-term service agreements covering preventive maintenance, spare parts supply, technical training, and 24/7 emergency support. We ensure your equipment operates at peak performance throughout its lifecycle."
+    fields:
+      title: "Service Fields"
+      sales:
+        title: "Sales & Supply"
+        description: "Equipment selection consulting, quotation, procurement, and delivery of cryogenic pumps and LNG transfer systems."
+      installation:
+        title: "Installation"
+        description: "On-site installation supervision and technical guidance for proper equipment mounting and integration."
+      commissioning:
+        title: "Commissioning & Sea Trial"
+        description: "Complete commissioning support including system testing, performance validation, and sea trial assistance."
+      after_sales:
+        title: "After-Sales & Maintenance"
+        description: "Spare parts supply, preventive maintenance programs, and 24/7 technical support for all installed equipment."
+      pmo:
+        title: "PM/PMO Support"
+        description: "Project management and PMO support for complex multi-system installations and fleet-wide deployments."
+      training:
+        title: "Technical Training"
+        description: "Operator and maintenance training programs for ship crew and shore-based technical teams."
+    process:
+      title: "Our Process"
+      steps:
+        inquiry: "Inquiry"
+        consultation: "Consultation"
+        supply: "Supply"
+        installation: "Installation"
+        commissioning: "Commissioning"
+        sea_trial: "Sea Trial"
+        warranty: "Warranty"
+        maintenance: "Maintenance"
+  about:
+    hero:
+      title: "About Us"
+      subtitle: "Bridging world-class European cryogenic technology with Asian maritime excellence"
+    story:
+      label: "Our Story"
+      title: "Who We Are"
+      paragraph_1: "Jason Bourmount is the exclusive sales and service representative for Vanzetti Engineering (Italy) and MannTek (Sweden) in Korea and Japan."
+      paragraph_2: "We specialize in cryogenic pump systems and LNG transfer solutions for the maritime, industrial, and energy sectors. Our team bridges the gap between European OEM expertise and the rapidly expanding Asian LNG market."
+      paragraph_3: "With a commitment to technical excellence and customer service, we ensure that every project — from initial consultation to ongoing maintenance — meets the highest international standards."
+    values:
+      title: "Our Core Values"
+      reliability:
+        title: "Reliability"
+        description: "Proven equipment and consistent service delivery across every project, backed by decades of OEM heritage."
+      safety:
+        title: "Safety"
+        description: "SIL2 certified systems and rigorous safety protocols ensure the highest standards in every LNG operation."
+      expertise:
+        title: "Expertise"
+        description: "Deep technical knowledge of cryogenic systems, marine regulations, and LNG infrastructure across Korea and Japan."
+      partnership:
+        title: "Partnership"
+        description: "Long-term relationships with customers, shipyards, and OEMs built on trust, transparency, and mutual success."
+    partnerships:
+      title: "Our Principals"
+      vanzetti:
+        description: "Italian cryogenic pump manufacturer with 40+ years of excellence. Submerged and reciprocating pumps for LNG FGSS, bunkering, and industrial applications."
+        badges:
+          est: "Est. 1984"
+          engineering: "Italian Engineering"
+          marine: "Marine 70%"
+      manntek:
+        description: "Swedish LNG transfer systems manufacturer. Dry disconnect couplings, emergency release systems, and complete transfer solutions."
+        badges:
+          est: "Est. 1977"
+          precision: "Swedish Precision"
+          transfers: "35,000+ Transfers"
+    coverage:
+      title: "Our Coverage"
+      subtitle: "Comprehensive sales, installation, and after-sales support across Korea and Japan"
+      korea:
+        title: "Korea"
+        description: "Full service coverage across all major Korean shipyards and ports, including Hyundai, Samsung, Daewoo, and STX facilities. Direct support for newbuild projects and fleet maintenance."
+      japan:
+        title: "Japan"
+        description: "Service coverage for Japanese shipyards, LNG terminals, and maritime operators. Support for both marine and shore-based LNG infrastructure projects."
+    expertise:
+      title: "Domain Expertise"
+      fgss:
+        title: "LNG FGSS"
+        description: "Fuel Gas Supply Systems for LNG-powered vessels"
+      pumps:
+        title: "Cryogenic Pumps"
+        description: "Submerged, reciprocating, and transfer pumps"
+      transfer:
+        title: "LNG Transfer & Bunkering"
+        description: "Complete LNG transfer and bunkering solutions"
+      compliance:
+        title: "Marine Compliance"
+        description: "Class society and flag state regulatory compliance"
+  contact:
+    hero_subtitle: "Get in touch with our team for product inquiries, service requests, or technical support"
+    form:
+      title: "Send us a message"
+      company: "Company Name"
+      name: "Your Name"
+      email: "Email"
+      phone: "Phone"
+      country: "Country"
+      country_options:
+        korea: "Korea"
+        japan: "Japan"
+        other: "Other"
+      inquiry_type: "Inquiry Type"
+      inquiry_options:
+        product: "Product Inquiry"
+        service: "Service Request"
+        spare_parts: "Spare Parts"
+        technical: "Technical Support"
+        general: "General"
+      product_interest: "Product Interest"
+      product_both: "Both"
+      message: "Message"
+      submit: "Send Inquiry"
+      response_time: "We typically respond within 1 business day."
+      error: "Please fill in all required fields."
+    info:
+      title: "Contact Information"
+      email: "account@jasonbourmount.com"
+      phone: "+82-51-782-1207"
+      mobile: "+82-10-4321-1207"
+      hours: "Mon-Fri, 9:00 AM - 6:00 PM KST"
+      location: "Busan, Korea"
+    principals:
+      title: "Our Principals"
+    downloads:
+      title: "Quick Downloads"
+      catalog: "Product Catalog (PDF)"
+      brochure: "Company Brochure (PDF)"
+    thank_you:
+      title: "Thank You!"
+      message: "Your inquiry has been submitted successfully. We'll get back to you within 1 business day."
+      back: "Back to Home"

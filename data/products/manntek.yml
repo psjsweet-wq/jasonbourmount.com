@@ -1,0 +1,164 @@
+products:
+  - id: dcc
+    name: "DCC (Dry Cryogenic Coupling)"
+    category:
+      en: "Dry Disconnect Coupling"
+      kr: "드라이 디스커넥트 커플링"
+    type:
+      en: "ISO 21593 Certified LNG Coupling"
+      kr: "ISO 21593 인증 LNG 커플링"
+    summary:
+      en: "Industry-standard dry cryogenic coupling rated to -196°C with less than 1 minute connection time. ISO 21593 certified for safe and efficient LNG transfer operations."
+      kr: "-196°C 대응, 1분 이내 연결이 가능한 산업 표준 드라이 극저온 커플링. 안전하고 효율적인 LNG 이송을 위한 ISO 21593 인증."
+    specs:
+      temperature: "-196°C"
+      connection_time: "<1 min"
+      certification: "ISO 21593"
+    features:
+      en:
+        - "ISO 21593 certified"
+        - "Less than 1 minute connection time"
+        - "Zero spillage dry disconnect"
+        - "Rated to -196°C cryogenic service"
+      kr:
+        - "ISO 21593 인증"
+        - "1분 미만의 연결 시간"
+        - "무누출 드라이 분리"
+        - "-196°C 극저온 서비스 대응"
+    image: "dcc.jpg"
+
+  - id: perc
+    name: "PERC (Powered Emergency Release Coupling)"
+    category:
+      en: "Emergency Release System"
+      kr: "비상 분리 시스템"
+    type:
+      en: "SIL2 Certified Safety Coupling"
+      kr: "SIL2 인증 안전 커플링"
+    summary:
+      en: "Nitrogen-powered emergency release coupling with SIL2 certification. Provides automatic emergency disconnection to prevent damage during LNG transfer operations."
+      kr: "SIL2 인증의 질소 구동 비상 분리 커플링. LNG 이송 중 사고 방지를 위한 자동 비상 분리 기능."
+    specs:
+      certification: "SIL2"
+      power: "Nitrogen"
+      type: "Emergency Release"
+    features:
+      en:
+        - "SIL2 safety certified"
+        - "Nitrogen-powered actuation (no hydraulics)"
+        - "Automatic emergency disconnection"
+        - "Zero environmental risk"
+      kr:
+        - "SIL2 안전 인증"
+        - "질소 구동 작동 (유압 불필요)"
+        - "자동 비상 분리"
+        - "환경 위험 제로"
+    image: "perc.jpg"
+
+  - id: cbc
+    name: "CBC (Cryogenic Breakaway Coupling)"
+    category:
+      en: "Breakaway Coupling"
+      kr: "브레이크어웨이 커플링"
+    type:
+      en: "Auto-Sealing Safety Coupling"
+      kr: "자동 밀봉 안전 커플링"
+    summary:
+      en: "Cryogenic breakaway coupling with auto-sealing poppet valves. Provides automatic disconnection and sealing in case of excessive load or emergency."
+      kr: "자동 밀봉 포핏 밸브를 갖춘 극저온 브레이크어웨이 커플링. 과부하 또는 비상 시 자동 분리 및 밀봉."
+    specs:
+      type: "Breakaway"
+      sealing: "Auto-sealing poppet valves"
+    features:
+      en:
+        - "Auto-sealing poppet valve design"
+        - "Automatic disconnection under excess load"
+        - "Prevents hose damage and spills"
+        - "Quick reconnection capability"
+      kr:
+        - "자동 밀봉 포핏 밸브 설계"
+        - "과부하 시 자동 분리"
+        - "호스 손상 및 누출 방지"
+        - "신속한 재연결 가능"
+    image: "cbc.jpg"
+
+  - id: vsd
+    name: "VSD (Valve Shut-off Device)"
+    category:
+      en: "Valve Control System"
+      kr: "밸브 제어 시스템"
+    type:
+      en: "3-Wire Monitoring System"
+      kr: "3선식 모니터링 시스템"
+    summary:
+      en: "Valve shut-off device with 3-wire monitoring for precise valve position feedback. Essential component for safe and controlled LNG transfer operations."
+      kr: "정밀한 밸브 위치 피드백을 위한 3선식 모니터링이 가능한 밸브 차단 장치. 안전하고 제어된 LNG 이송의 필수 구성요소."
+    specs:
+      monitoring: "3-wire"
+      type: "Shut-off Device"
+    features:
+      en:
+        - "3-wire position monitoring"
+        - "Precise valve position feedback"
+        - "Integrated safety logic"
+        - "Compatible with all MannTek systems"
+      kr:
+        - "3선식 위치 모니터링"
+        - "정밀한 밸브 위치 피드백"
+        - "통합 안전 로직"
+        - "모든 MannTek 시스템과 호환"
+    image: "vsd.jpg"
+
+  - id: hpn2
+    name: "HPN2 PLC Control System"
+    category:
+      en: "Control System"
+      kr: "제어 시스템"
+    type:
+      en: "SIL2 Siemens PLC System"
+      kr: "SIL2 Siemens PLC 시스템"
+    summary:
+      en: "SIL2 certified PLC control system based on Siemens platform. Provides integrated control and monitoring for complete LNG transfer system operation."
+      kr: "Siemens 플랫폼 기반 SIL2 인증 PLC 제어 시스템. 완전한 LNG 이송 시스템 운전을 위한 통합 제어 및 모니터링."
+    specs:
+      certification: "SIL2"
+      platform: "Siemens PLC"
+    features:
+      en:
+        - "SIL2 safety certified"
+        - "Siemens PLC platform"
+        - "Complete system integration"
+        - "Remote monitoring capability"
+      kr:
+        - "SIL2 안전 인증"
+        - "Siemens PLC 플랫폼"
+        - "완전한 시스템 통합"
+        - "원격 모니터링 기능"
+    image: "hpn2.jpg"
+
+  - id: hose_accessories
+    name: "LNG Transfer Hose & Accessories"
+    category:
+      en: "Transfer Equipment"
+      kr: "이송 장비"
+    type:
+      en: "Hoses, Swivels & Accessories"
+      kr: "호스, 스위블 및 부속품"
+    summary:
+      en: "Complete range of LNG transfer hoses, swivel joints, and accessories. Designed for safe and efficient cryogenic fluid transfer in marine and shore-based applications."
+      kr: "LNG 이송 호스, 스위블 조인트 및 부속품의 전체 라인업. 해양 및 육상 기반 극저온 유체 이송을 위한 안전하고 효율적인 설계."
+    specs:
+      application: "Marine & Shore"
+      type: "Hoses & Accessories"
+    features:
+      en:
+        - "Cryogenic-rated materials"
+        - "Marine and shore applications"
+        - "Flexible swivel joint design"
+        - "Full accessory range available"
+      kr:
+        - "극저온 대응 소재"
+        - "해양 및 육상 적용"
+        - "유연한 스위블 조인트 설계"
+        - "전체 부속품 라인업"
+    image: "hose_accessories.jpg"

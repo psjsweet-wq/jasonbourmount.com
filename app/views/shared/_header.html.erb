@@ -1,0 +1,72 @@
+<header data-controller="sticky-header mobile-menu"
+        data-sticky-header-target="header"
+        class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6 h-[70px] flex items-center justify-between">
+    <%# Logo — inverted (white) when transparent, normal (dark) when scrolled %>
+    <%= link_to root_path, class: "flex items-center" do %>
+      <%= image_tag "logo.png", alt: "Jason Bourmount",
+          class: "h-10 w-auto brightness-0 invert transition-all duration-300",
+          data: { sticky_header_target: "logo" } %>
+    <% end %>
+
+    <%# Desktop Navigation — white text when transparent, dark when scrolled %>
+    <nav class="hidden md:flex items-center gap-8" aria-label="Main navigation">
+      <%= link_to t("nav.about"), about_path,
+          class: "text-sm font-medium text-white/80 hover:text-white transition-colors duration-200",
+          data: { sticky_header_target: "navLink" } %>
+      <%= link_to t("nav.products"), products_path,
+          class: "text-sm font-medium text-white/80 hover:text-white transition-colors duration-200",
+          data: { sticky_header_target: "navLink" } %>
+      <%= link_to t("nav.services"), services_path,
+          class: "text-sm font-medium text-white/80 hover:text-white transition-colors duration-200",
+          data: { sticky_header_target: "navLink" } %>
+      <%= link_to t("nav.contact"), contact_path,
+          class: "text-sm font-medium text-white/80 hover:text-white transition-colors duration-200",
+          data: { sticky_header_target: "navLink" } %>
+    </nav>
+
+    <%# Right side: Language toggle + CTA %>
+    <div class="hidden md:flex items-center gap-4">
+      <div class="flex items-center gap-1 text-sm">
+        <%= link_to "EN", root_path(locale: :en),
+            class: "px-2 py-1 rounded #{I18n.locale == :en ? 'text-white font-semibold' : 'text-white/50 hover:text-white/80'}",
+            data: { sticky_header_target: "langLink", active_locale: (I18n.locale == :en).to_s } %>
+        <span class="text-white/30" data-sticky-header-target="langDivider">|</span>
+        <%= link_to "KR", root_path(locale: :kr),
+            class: "px-2 py-1 rounded #{I18n.locale == :kr ? 'text-white font-semibold' : 'text-white/50 hover:text-white/80'}",
+            data: { sticky_header_target: "langLink", active_locale: (I18n.locale == :kr).to_s } %>
+      </div>
+      <%= link_to t("nav.contact_us"), contact_path, class: "btn-primary text-sm !py-2 !px-4" %>
+    </div>
+
+    <%# Mobile hamburger — white when transparent, navy when scrolled %>
+    <button data-mobile-menu-target="trigger"
+            data-sticky-header-target="hamburger"
+            data-action="mobile-menu#toggle"
+            class="md:hidden p-2 text-white focus:outline-none focus:ring-2 focus:ring-ice-blue rounded"
+            aria-label="Toggle menu"
+            aria-expanded="false">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </div>
+
+  <%# Mobile Menu Panel — keeps own bg-white, no changes needed %>
+  <div data-mobile-menu-target="menu"
+       class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg">
+    <nav class="max-w-[1200px] mx-auto px-4 py-4 flex flex-col gap-3" aria-label="Mobile navigation">
+      <%= link_to t("nav.about"), about_path, class: "text-base font-medium text-gray-700 hover:text-ice-blue py-2" %>
+      <%= link_to t("nav.products"), products_path, class: "text-base font-medium text-gray-700 hover:text-ice-blue py-2" %>
+      <%= link_to t("nav.services"), services_path, class: "text-base font-medium text-gray-700 hover:text-ice-blue py-2" %>
+      <%= link_to t("nav.contact"), contact_path, class: "text-base font-medium text-gray-700 hover:text-ice-blue py-2" %>
+      <div class="flex items-center gap-2 pt-2 border-t border-gray-100">
+        <%= link_to "EN", root_path(locale: :en),
+            class: "px-3 py-1 rounded text-sm #{I18n.locale == :en ? 'bg-ice-blue text-white' : 'text-gray-500'}" %>
+        <%= link_to "KR", root_path(locale: :kr),
+            class: "px-3 py-1 rounded text-sm #{I18n.locale == :kr ? 'bg-ice-blue text-white' : 'text-gray-500'}" %>
+      </div>
+      <%= link_to t("nav.contact_us"), contact_path, class: "btn-primary text-center mt-2" %>
+    </nav>
+  </div>
+</header>
