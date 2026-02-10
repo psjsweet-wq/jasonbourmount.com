@@ -34,7 +34,8 @@ export default class extends Controller {
     if (this.hasLogoTarget) {
       this.logoTarget.classList.toggle("brightness-0", !scrolled)
       this.logoTarget.classList.toggle("invert", !scrolled)
-      this.logoTarget.classList.toggle("drop-shadow-[0_1px_2px_rgba(0,0,0,0.3)]", !scrolled)
+      this.logoTarget.classList.toggle("contrast-200", !scrolled)
+      this.logoTarget.classList.toggle("drop-shadow-[0_0_8px_rgba(255,255,255,0.4)]", !scrolled)
     }
 
     // Desktop nav links: white on transparent, gray-700 on scrolled
