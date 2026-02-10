@@ -15,11 +15,19 @@ export default class extends Controller {
   connect() {
     this.boundScroll = this.#onScroll.bind(this)
     window.addEventListener("scroll", this.boundScroll, { passive: true })
+    // Run immediately + after frame to handle Turbo cache restore timing
     this.#onScroll()
+    requestAnimationFrame(() => this.#onScroll())
+
+    // Re-evaluate on Turbo navigation events
+    document.addEventListener("turbo:render", this.boundScroll)
+    document.addEventListener("turbo:load", this.boundScroll)
   }
 
   disconnect() {
     window.removeEventListener("scroll", this.boundScroll)
+    document.removeEventListener("turbo:render", this.boundScroll)
+    document.removeEventListener("turbo:load", this.boundScroll)
   }
 
   #onScroll() {
