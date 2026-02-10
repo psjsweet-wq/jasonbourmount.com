@@ -1,9 +1,11 @@
 <%# Expects local: product (Hash from YAML) %>
 <div class="card group">
-  <div class="aspect-[16/10] bg-gray-200 overflow-hidden">
-    <div class="w-full h-full flex items-center justify-center text-gray-400 text-sm">
-      <%= product["name"] %>
-    </div>
+  <div class="aspect-[16/10] bg-light-gray overflow-hidden">
+    <% image_file = product["image"] || "products/#{product['id']}.webp" %>
+    <%= image_tag image_file,
+        alt: product["name"],
+        class: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300",
+        loading: "lazy" %>
   </div>
   <div class="p-5">
     <span class="inline-block px-2 py-1 text-xs font-medium bg-ice-blue/10 text-ice-blue rounded-full mb-2">

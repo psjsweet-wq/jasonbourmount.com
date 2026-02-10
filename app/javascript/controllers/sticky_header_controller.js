@@ -9,7 +9,7 @@ import { Controller } from "@hotwired/stimulus"
  * Values: threshold (Number, default: 50)
  */
 export default class extends Controller {
-  static targets = ["header", "logo", "navLink", "langLink", "langDivider", "hamburger"]
+  static targets = ["header", "logo", "navLink", "langLink", "langDivider", "hamburger", "scrim"]
   static values = { threshold: { type: Number, default: 50 } }
 
   connect() {
@@ -34,6 +34,7 @@ export default class extends Controller {
     if (this.hasLogoTarget) {
       this.logoTarget.classList.toggle("brightness-0", !scrolled)
       this.logoTarget.classList.toggle("invert", !scrolled)
+      this.logoTarget.classList.toggle("drop-shadow-[0_1px_2px_rgba(0,0,0,0.3)]", !scrolled)
     }
 
     // Desktop nav links: white on transparent, gray-700 on scrolled
@@ -66,6 +67,11 @@ export default class extends Controller {
     if (this.hasHamburgerTarget) {
       this.hamburgerTarget.classList.toggle("text-white", !scrolled)
       this.hamburgerTarget.classList.toggle("text-navy", scrolled)
+    }
+
+    // Gradient scrim — visible when transparent, hidden when scrolled (white bg takes over)
+    if (this.hasScrimTarget) {
+      this.scrimTarget.classList.toggle("opacity-0", scrolled)
     }
   }
 }

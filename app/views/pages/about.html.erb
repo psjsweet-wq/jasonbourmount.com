@@ -30,8 +30,20 @@
         <p class="text-gray-600 leading-relaxed mb-4"><%= t("about.story.paragraph_2") %></p>
         <p class="text-gray-600 leading-relaxed"><%= t("about.story.paragraph_3") %></p>
       </div>
-      <div class="aspect-[4/3] bg-gray-200 rounded-xl flex items-center justify-center text-gray-400 text-sm">
-        Image Placeholder
+      <div class="aspect-[4/3] bg-gradient-to-br from-navy via-navy-light to-navy rounded-xl flex flex-col items-center justify-center p-8">
+        <%= image_tag "logo.png", alt: "Jason Bourmount",
+            class: "h-14 w-auto brightness-0 invert mb-8",
+            loading: "lazy" %>
+        <div class="w-16 border-t border-white/20 mb-8"></div>
+        <p class="text-white/40 text-xs font-medium uppercase tracking-[0.2em] mb-6"><%= t("about.story.partners_label", default: "Exclusive Partners") %></p>
+        <div class="flex items-center gap-8">
+          <%= image_tag "vanzetti-logo3.png", alt: "Vanzetti Engineering",
+              class: "h-7 w-auto brightness-0 invert opacity-60",
+              loading: "lazy" %>
+          <%= image_tag "manntek-logo.png", alt: "MannTek",
+              class: "h-7 w-auto brightness-0 invert opacity-60",
+              loading: "lazy" %>
+        </div>
       </div>
     </div>
   </div>

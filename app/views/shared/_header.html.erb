@@ -1,11 +1,14 @@
 <header data-controller="sticky-header mobile-menu"
         data-sticky-header-target="header"
         class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300">
-  <div class="max-w-[1200px] mx-auto px-4 sm:px-6 h-[70px] flex items-center justify-between">
+  <%# Gradient scrim behind header — ensures logo/nav visibility on light hero images %>
+  <div class="absolute inset-0 bg-gradient-to-b from-black/40 to-transparent pointer-events-none transition-opacity duration-300"
+       data-sticky-header-target="scrim"></div>
+  <div class="relative max-w-[1200px] mx-auto px-4 sm:px-6 h-[70px] flex items-center justify-between">
     <%# Logo — inverted (white) when transparent, normal (dark) when scrolled %>
     <%= link_to root_path, class: "flex items-center" do %>
       <%= image_tag "logo.png", alt: "Jason Bourmount",
-          class: "h-10 w-auto brightness-0 invert transition-all duration-300",
+          class: "h-10 w-auto brightness-0 invert drop-shadow-[0_1px_2px_rgba(0,0,0,0.3)] transition-all duration-300",
           data: { sticky_header_target: "logo" } %>
     <% end %>
 

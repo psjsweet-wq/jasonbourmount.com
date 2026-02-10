@@ -38,8 +38,10 @@
           <% end %>
         </div>
       </div>
-      <div class="aspect-[4/3] bg-gray-200 rounded-xl flex items-center justify-center text-gray-400 text-sm">
-        Image Placeholder
+      <div class="aspect-[4/3] bg-light-gray rounded-xl overflow-hidden">
+        <%= image_tag "products/manntek-hq.jpg",
+            alt: "MannTek Headquarters — Mariestad, Sweden",
+            class: "w-full h-full object-cover" %>
       </div>
     </div>
   </div>
@@ -97,10 +99,14 @@
   <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
     <h2 class="section-title text-center mb-12" data-scroll-animation-target="item"><%= t("products.manntek.references_title") %></h2>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6" data-scroll-animation-target="item">
-      <% %w[viking_grace kairos isla_bella].each do |ref| %>
+      <% references = { "viking_grace" => "viking-grace.jpg", "kairos" => "kairos.jpg", "isla_bella" => "isla-bella.jpg" } %>
+      <% references.each do |ref, img| %>
         <div class="card overflow-hidden">
-          <div class="aspect-[16/10] bg-gray-200 flex items-center justify-center text-gray-400 text-sm">
-            <%= t("products.manntek.references.#{ref}.name") %>
+          <div class="aspect-[16/10] bg-light-gray overflow-hidden">
+            <%= image_tag "products/#{img}",
+                alt: t("products.manntek.references.#{ref}.name"),
+                class: "w-full h-full object-cover",
+                loading: "lazy" %>
           </div>
           <div class="p-5">
             <h3 class="font-bold text-navy text-lg mb-1"><%= t("products.manntek.references.#{ref}.name") %></h3>

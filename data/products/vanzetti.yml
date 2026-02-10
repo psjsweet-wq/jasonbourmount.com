@@ -24,7 +24,7 @@ products:
         - "안전을 위한 밀폐형 모터"
         - "낮은 NPSH 요구"
         - "탱크 설치에 적합한 컴팩트 설계"
-    image: "artika.jpg"
+    image: "products/artika.webp"
 
   - id: vt3
     name: "VT-3 Series"
@@ -51,7 +51,7 @@ products:
         - "ME-GI 엔진 요구사항에 맞춘 설계"
         - "긴 서비스 주기"
         - "검증된 해양 실적"
-    image: "vt3.jpg"
+    image: "products/vt3.webp"
 
   - id: esk_imo
     name: "ESK-IMO Series"
@@ -78,7 +78,7 @@ products:
         - "서비스 시 탱크 진입 불필요"
         - "벙커링 운전에 최적화"
         - "IMO 규정 준수 설계"
-    image: "esk_imo.jpg"
+    image: "products/esk_imo.webp"
 
   - id: dsm
     name: "DSM Series"
@@ -105,7 +105,7 @@ products:
         - "연속 운전에 적합한 설계"
         - "낮은 진동 및 소음"
         - "다양한 LNG 등급 호환"
-    image: "dsm.jpg"
+    image: "products/dsm.webp"
 
   - id: sgm
     name: "SGM Series"
@@ -132,7 +132,7 @@ products:
         - "여러 극저온 유체 호환"
         - "견고한 구조"
         - "낮은 유지보수 요구"
-    image: "sgm.jpg"
+    image: "products/sgm.webp"
 
   - id: vt1_hph
     name: "VT-1/VT-100/HPH Series"
@@ -159,4 +159,4 @@ products:
         - "실린더 충전소 호환"
         - "조절 가능한 유량"
         - "긴 수명"
-    image: "vt1_hph.jpg"
+    image: "products/vt1_hph.webp"
