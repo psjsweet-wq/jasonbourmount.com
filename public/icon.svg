@@ -1,3 +1,11 @@
-<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
-  <circle cx="256" cy="256" r="256" fill="red"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Jason Bourmount favicon — interlocking rings -->
+  <!-- Pink/Red ring -->
+  <circle cx="220" cy="256" r="140" fill="none" stroke="#D6275A" stroke-width="48"/>
+  <!-- Blue ring — behind on left half, in front on right half -->
+  <circle cx="292" cy="256" r="140" fill="none" stroke="#2B3990" stroke-width="48"/>
+  <!-- Redraw the front arc of the pink ring (right side overlap) -->
+  <path d="M 220 116 A 140 140 0 0 1 360 256" fill="none" stroke="#D6275A" stroke-width="48"/>
+  <!-- Redraw the front arc of the blue ring (bottom-left overlap) -->
+  <path d="M 292 396 A 140 140 0 0 1 152 256" fill="none" stroke="#2B3990" stroke-width="48"/>
 </svg>
