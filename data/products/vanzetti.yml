@@ -8,8 +8,8 @@ products:
       en: "FGSS Main/Booster Pump"
       kr: "FGSS 메인/부스터 펌프"
     summary:
-      en: "High-efficiency submerged centrifugal pumps designed for LNG fuel gas supply systems. Proven performance in marine FGSS applications with flow rates from 10 to 546 m³/h."
-      kr: "LNG 연료가스 공급 시스템용 고효율 수중 원심 펌프. 10~546 m³/h의 유량으로 해양 FGSS 분야에서 검증된 성능."
+      en: "Submerged centrifugal pumps for LNG FGSS with flow rates from 10 to 546 m³/h."
+      kr: "LNG FGSS용 수중 원심 펌프. 10~546 m³/h 유량 대응."
     specs:
       flow_rate: "10-546 m³/h"
       application: "FGSS"
@@ -35,8 +35,8 @@ products:
       en: "ME-GI Engine Fuel Pump"
       kr: "ME-GI 엔진 연료 펌프"
     summary:
-      en: "High-pressure reciprocating pumps delivering 300-360 bar for ME-GI dual-fuel engine applications. Industry-leading reliability for high-pressure LNG injection systems."
-      kr: "ME-GI 이중연료 엔진용 300~360 bar 고압 왕복동 펌프. 고압 LNG 분사 시스템에서 업계 최고의 신뢰성."
+      en: "High-pressure reciprocating pumps delivering 300–360 bar for ME-GI dual-fuel engines."
+      kr: "ME-GI 이중연료 엔진용 300~360 bar 고압 왕복동 펌프."
     specs:
       pressure: "300-360 bar"
       application: "ME-GI"
@@ -62,8 +62,8 @@ products:
       en: "LNG Bunkering Pump"
       kr: "LNG 벙커링 펌프"
     summary:
-      en: "Retractable submerged pumps specifically designed for LNG bunkering operations. Easy maintenance with retractable design allowing pump removal without tank entry."
-      kr: "LNG 벙커링 작업을 위해 특별히 설계된 인출식 수중 펌프. 탱크 진입 없이 펌프 제거가 가능한 인출식 설계로 간편한 유지보수."
+      en: "Retractable submerged pumps for LNG bunkering. Pump removal without tank entry."
+      kr: "LNG 벙커링용 인출식 수중 펌프. 탱크 진입 없이 펌프 제거 가능."
     specs:
       application: "LNG Bunkering"
       design: "Retractable"
@@ -89,8 +89,8 @@ products:
       en: "LNG Transfer Pump"
       kr: "LNG 이송 펌프"
     summary:
-      en: "Centrifugal pumps designed for efficient LNG transfer operations. Reliable performance for ship-to-ship and terminal-to-ship LNG transfer applications."
-      kr: "효율적인 LNG 이송 작업을 위해 설계된 원심 펌프. Ship-to-Ship 및 터미널-선박 간 LNG 이송에서 안정적인 성능."
+      en: "Centrifugal pumps for ship-to-ship and terminal-to-ship LNG transfer."
+      kr: "Ship-to-Ship 및 터미널-선박 간 LNG 이송용 원심 펌프."
     specs:
       application: "LNG Transfer"
       type: "Centrifugal"
@@ -116,8 +116,8 @@ products:
       en: "Industrial Cryogenic Pump"
       kr: "산업용 극저온 펌프"
     summary:
-      en: "Submerged motor pumps for industrial cryogenic applications. Versatile design suitable for LNG, LPG, and other cryogenic fluid handling."
-      kr: "산업용 극저온 애플리케이션을 위한 수중 모터 펌프. LNG, LPG 및 기타 극저온 유체 처리에 적합한 다목적 설계."
+      en: "Submerged motor pumps for LNG, LPG, and other cryogenic fluids."
+      kr: "LNG, LPG 및 기타 극저온 유체용 수중 모터 펌프."
     specs:
       application: "Industrial"
       type: "Submerged Motor"
@@ -143,8 +143,8 @@ products:
       en: "Industrial / Cylinder Filling Pump"
       kr: "산업용 / 실린더 충전 펌프"
     summary:
-      en: "Reciprocating pumps for industrial applications and cylinder filling. Reliable performance for gas plants, distribution centers, and cylinder filling stations."
-      kr: "산업용 및 실린더 충전을 위한 왕복동 펌프. 가스 플랜트, 유통 센터 및 실린더 충전소에서 안정적인 성능."
+      en: "Reciprocating pumps for gas plants and cylinder filling stations."
+      kr: "가스 플랜트 및 실린더 충전소용 왕복동 펌프."
     specs:
       application: "Industrial/Cylinder Filling"
       type: "Reciprocating"

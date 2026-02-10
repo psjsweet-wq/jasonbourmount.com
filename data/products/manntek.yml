@@ -8,8 +8,8 @@ products:
       en: "ISO 21593 Certified LNG Coupling"
       kr: "ISO 21593 인증 LNG 커플링"
     summary:
-      en: "Industry-standard dry cryogenic coupling rated to -196°C with less than 1 minute connection time. ISO 21593 certified for safe and efficient LNG transfer operations."
-      kr: "-196°C 대응, 1분 이내 연결이 가능한 산업 표준 드라이 극저온 커플링. 안전하고 효율적인 LNG 이송을 위한 ISO 21593 인증."
+      en: "ISO 21593 certified dry cryogenic coupling rated to -196°C. Under 1 min connection."
+      kr: "ISO 21593 인증, -196°C 대응 드라이 극저온 커플링. 1분 이내 연결."
     specs:
       temperature: "-196°C"
       connection_time: "<1 min"
@@ -36,8 +36,8 @@ products:
       en: "SIL2 Certified Safety Coupling"
       kr: "SIL2 인증 안전 커플링"
     summary:
-      en: "Nitrogen-powered emergency release coupling with SIL2 certification. Provides automatic emergency disconnection to prevent damage during LNG transfer operations."
-      kr: "SIL2 인증의 질소 구동 비상 분리 커플링. LNG 이송 중 사고 방지를 위한 자동 비상 분리 기능."
+      en: "SIL2 certified, nitrogen-powered emergency release coupling for LNG transfer safety."
+      kr: "SIL2 인증 질소 구동 비상 분리 커플링. LNG 이송 안전 보장."
     specs:
       certification: "SIL2"
       power: "Nitrogen"
@@ -64,8 +64,8 @@ products:
       en: "Auto-Sealing Safety Coupling"
       kr: "자동 밀봉 안전 커플링"
     summary:
-      en: "Cryogenic breakaway coupling with auto-sealing poppet valves. Provides automatic disconnection and sealing in case of excessive load or emergency."
-      kr: "자동 밀봉 포핏 밸브를 갖춘 극저온 브레이크어웨이 커플링. 과부하 또는 비상 시 자동 분리 및 밀봉."
+      en: "Auto-sealing cryogenic breakaway coupling. Disconnects and seals under excess load."
+      kr: "자동 밀봉 극저온 브레이크어웨이 커플링. 과부하 시 자동 분리 및 밀봉."
     specs:
       type: "Breakaway"
       sealing: "Auto-sealing poppet valves"
@@ -91,8 +91,8 @@ products:
       en: "3-Wire Monitoring System"
       kr: "3선식 모니터링 시스템"
     summary:
-      en: "Valve shut-off device with 3-wire monitoring for precise valve position feedback. Essential component for safe and controlled LNG transfer operations."
-      kr: "정밀한 밸브 위치 피드백을 위한 3선식 모니터링이 가능한 밸브 차단 장치. 안전하고 제어된 LNG 이송의 필수 구성요소."
+      en: "3-wire monitored valve shut-off device for precise position feedback."
+      kr: "정밀한 위치 피드백을 위한 3선식 모니터링 밸브 차단 장치."
     specs:
       monitoring: "3-wire"
       type: "Shut-off Device"
@@ -118,8 +118,8 @@ products:
       en: "SIL2 Siemens PLC System"
       kr: "SIL2 Siemens PLC 시스템"
     summary:
-      en: "SIL2 certified PLC control system based on Siemens platform. Provides integrated control and monitoring for complete LNG transfer system operation."
-      kr: "Siemens 플랫폼 기반 SIL2 인증 PLC 제어 시스템. 완전한 LNG 이송 시스템 운전을 위한 통합 제어 및 모니터링."
+      en: "SIL2 certified Siemens PLC for integrated LNG transfer control and monitoring."
+      kr: "SIL2 인증 Siemens PLC 기반 LNG 이송 통합 제어 시스템."
     specs:
       certification: "SIL2"
       platform: "Siemens PLC"
@@ -145,8 +145,8 @@ products:
       en: "Hoses, Swivels & Accessories"
       kr: "호스, 스위블 및 부속품"
     summary:
-      en: "Complete range of LNG transfer hoses, swivel joints, and accessories. Designed for safe and efficient cryogenic fluid transfer in marine and shore-based applications."
-      kr: "LNG 이송 호스, 스위블 조인트 및 부속품의 전체 라인업. 해양 및 육상 기반 극저온 유체 이송을 위한 안전하고 효율적인 설계."
+      en: "LNG transfer hoses, swivel joints, and accessories for marine and shore use."
+      kr: "해양 및 육상용 LNG 이송 호스, 스위블 조인트 및 부속품."
     specs:
       application: "Marine & Shore"
       type: "Hoses & Accessories"
