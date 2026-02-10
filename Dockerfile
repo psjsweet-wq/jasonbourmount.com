@@ -76,5 +76,7 @@ RUN rm -rf tmp/cache/bootsnap*
 ENTRYPOINT ["/rails/bin/docker-entrypoint"]
 
 # Start server via Thruster by default, this can be overwritten at runtime
+# Railway sets PORT env var (typically 8080). Thruster must listen on that port.
+# HTTP_PORT tells Thruster which port to listen on; it proxies to Puma on 3000.
 EXPOSE 80
-CMD ["./bin/thrust", "./bin/rails", "server"]
+CMD ["sh", "-c", "HTTP_PORT=${PORT:-80} exec ./bin/thrust ./bin/rails server"]
