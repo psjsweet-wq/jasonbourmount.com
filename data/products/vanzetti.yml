@@ -135,7 +135,7 @@ products:
     image: "products/sgm.webp"
 
   - id: vt1_hph
-    name: "VT-1/VT-100/HPH Series"
+    name: "VT-1 / HPH Series"
     category:
       en: "Reciprocating Pumps"
       kr: "왕복동 펌프"

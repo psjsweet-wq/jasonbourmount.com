@@ -1,6 +1,6 @@
 products:
   - id: dcc
-    name: "DCC (Dry Cryogenic Coupling)"
+    name: "DCC Dry Cryogenic Coupling"
     category:
       en: "Dry Disconnect Coupling"
       kr: "드라이 디스커넥트 커플링"
@@ -28,7 +28,7 @@ products:
     image: "products/dcc.webp"
 
   - id: perc
-    name: "PERC (Powered Emergency Release Coupling)"
+    name: "PERC Emergency Release"
     category:
       en: "Emergency Release System"
       kr: "비상 분리 시스템"
@@ -56,7 +56,7 @@ products:
     image: "products/perc.webp"
 
   - id: cbc
-    name: "CBC (Cryogenic Breakaway Coupling)"
+    name: "CBC Breakaway Coupling"
     category:
       en: "Breakaway Coupling"
       kr: "브레이크어웨이 커플링"
@@ -83,7 +83,7 @@ products:
     image: "products/cbc.webp"
 
   - id: vsd
-    name: "VSD (Valve Shut-off Device)"
+    name: "VSD Shut-off Device"
     category:
       en: "Valve Control System"
       kr: "밸브 제어 시스템"
@@ -137,7 +137,7 @@ products:
     image: "products/hpn2.webp"
 
   - id: hose_accessories
-    name: "LNG Transfer Hose & Accessories"
+    name: "Hose & Accessories"
     category:
       en: "Transfer Equipment"
       kr: "이송 장비"
