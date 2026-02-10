@@ -78,5 +78,5 @@ ENTRYPOINT ["/rails/bin/docker-entrypoint"]
 # Start server directly via Puma (Puma reads PORT env var from puma.rb).
 # Railway/PaaS sets PORT automatically; Puma listens on it directly.
 # Thruster is skipped since Railway provides SSL termination and caching.
-EXPOSE 3000
+EXPOSE 8080
 CMD ["./bin/rails", "server"]
