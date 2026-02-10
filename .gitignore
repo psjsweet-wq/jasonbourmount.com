@@ -38,3 +38,6 @@
 !/app/assets/builds/.keep
 .DS_Store
 .claude/
+
+# Original unoptimized video
+hero-video-original.mp4

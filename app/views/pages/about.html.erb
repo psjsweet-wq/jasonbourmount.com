@@ -133,7 +133,7 @@
     <h2 class="section-title text-center mb-4" data-scroll-animation-target="item"><%= t("about.coverage.title") %></h2>
     <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12" data-scroll-animation-target="item"><%= t("about.coverage.subtitle") %></p>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8" data-scroll-animation-target="item">
-      <% %w[korea japan].each do |country| %>
+      <% %w[korea japan china global].each do |country| %>
         <div class="bg-white rounded-xl p-8 border border-gray-100">
           <h3 class="text-xl font-bold text-navy mb-3"><%= t("about.coverage.#{country}.title") %></h3>
           <p class="text-gray-600 text-sm leading-relaxed"><%= t("about.coverage.#{country}.description") %></p>

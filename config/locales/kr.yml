@@ -3,12 +3,12 @@ kr:
     skip_to_content: "본문으로 건너뛰기"
   meta:
     default:
-      title: "Jason Bourmount — 아시아 LNG 극저온 파트너"
-      description: "제이슨 버먼트는 한국과 일본에서 Vanzetti Engineering 및 MannTek의 독점 에이전트입니다. 극저온 펌프, LNG 이송 시스템 및 전주기 프로젝트 지원."
-      og_description: "한국과 일본에서 Vanzetti Engineering 및 MannTek의 독점 에이전트."
+      title: "Jason Bourmount — 신뢰할 수 있는 LNG 극저온 파트너"
+      description: "제이슨 버먼트는 Vanzetti Engineering 및 MannTek의 독점 에이전트입니다. 극저온 펌프, LNG 이송 시스템 및 전 세계 전주기 프로젝트 지원."
+      og_description: "Vanzetti Engineering 및 MannTek의 독점 에이전트. 전 세계 극저온 펌프 및 LNG 이송 시스템."
     home:
-      title: "아시아 LNG 극저온 파트너"
-      description: "제이슨 버먼트는 한국과 일본에서 Vanzetti Engineering 및 MannTek의 독점 에이전트입니다. 극저온 펌프, LNG 이송 시스템 및 전주기 프로젝트 지원."
+      title: "신뢰할 수 있는 LNG 극저온 파트너"
+      description: "제이슨 버먼트는 Vanzetti Engineering 및 MannTek의 독점 에이전트입니다. 극저온 펌프, LNG 이송 시스템 및 전 세계 전주기 프로젝트 지원."
     about:
       title: "회사소개"
       description: "제이슨 버먼트 — 한국과 일본에서 극저온 펌프 및 LNG 이송 시스템을 위한 Vanzetti Engineering 및 MannTek의 독점 대리점입니다."
@@ -34,7 +34,7 @@ kr:
     contact: "문의"
     contact_us: "문의하기"
   footer:
-    tagline_1: "아시아 최고의 LNG 극저온"
+    tagline_1: "신뢰할 수 있는 LNG 극저온"
     tagline_2: "파트너"
     company: "회사"
     products_title: "제품"
@@ -58,23 +58,26 @@ kr:
     subtitle: "LNG 극저온 장비에 대해 문의해 주세요."
   home:
     hero:
-      title: "아시아의 신뢰받는 LNG 극저온 파트너"
-      subtitle: "한국과 일본의 Vanzetti Engineering & MannTek 독점 에이전트"
+      title: "신뢰받는 LNG 극저온 파트너"
+      subtitle: ""
       cta_products: "제품 보기"
       cta_contact: "문의하기"
     intro:
       label: "회사소개"
-      title: "유럽의 기술력과 아시아 해양 산업의 가교"
-      paragraph_1: "Jason Bourmount는 한국과 일본에서 Vanzetti Engineering과 MannTek의 독점 대리점입니다. 해양 및 산업 분야를 위한 세계적 수준의 극저온 펌프와 LNG 이송 시스템을 전문적으로 공급하고 있습니다."
-      paragraph_2: "LNG 연료가스 공급 시스템(FGSS)과 벙커링 인프라에 대한 깊은 전문성을 바탕으로, 유럽 OEM 기술과 빠르게 성장하는 아시아 LNG 시장을 연결하는 핵심 역할을 수행하고 있습니다."
+      title: "Our Business, Our Partner"
+      paragraph_1: "Jason Bourmount는 극저온 펌핑 및 이송 기술 분야의 글로벌 리더입니다. 육상 및 해양 산업 고객이 공정을 보다 효율적으로 개선할 수 있도록 다양한 극저온 장비와 서비스를 제공합니다. 전 세계에 신뢰할 수 있는 고품질 솔루션을 공급합니다."
+      paragraph_2: "산업과 삶을 위한 더 나은 미래를 만들어 갑니다."
+      paragraph_3: "Jason Bourmount는 신뢰할 수 있는 극저온 솔루션과 자동화 기술로 소중한 고객을 지원하기 위해 믿음직한 파트너십을 구축합니다."
     partners:
       title: "파트너사"
       explore: "제품 보기"
       vanzetti:
         category: "극저온 펌프"
+        partner_scope: "한국과 일본의 독점 파트너"
         description: "1984년부터 이어온 이탈리아 엔지니어링의 우수성. LNG 해양 FGSS, 벙커링 및 산업용 수중·왕복동 극저온 펌프."
       manntek:
         category: "LNG 이송 시스템"
+        partner_scope: "한국의 독점 파트너"
         description: "1977년부터 이어온 스웨덴의 정밀 기술. 드라이 디스커넥트 커플링, 비상 분리 시스템, 35,000회 이상의 성공적인 LNG 이송 실적."
     numbers:
       service: "서비스 경력"
@@ -103,6 +106,7 @@ kr:
       title: "제품 라인업"
     vanzetti:
       category: "극저온 펌프"
+      partner_scope: "한국과 일본의 독점 파트너"
       description: "1984년부터 이어온 이탈리아 엔지니어링의 우수성. 해양 FGSS, LNG 벙커링 및 산업용 극저온 애플리케이션을 위한 수중·왕복동 극저온 펌프."
       hero_subtitle: "40년 이상의 이탈리아 엔지니어링 우수성"
       overview: "Vanzetti Engineering은 1984년부터 극저온 펌프 기술의 최전선에 있습니다. 매출의 70% 이상이 해양 분야, 75%가 아시아-태평양 지역에서 발생하며, LNG FGSS 및 벙커링 시스템의 신뢰할 수 있는 선택입니다."
@@ -113,6 +117,7 @@ kr:
         cagr: "CAGR +30%"
     manntek:
       category: "LNG 이송 시스템"
+      partner_scope: "한국의 독점 파트너"
       description: "1977년부터 이어온 스웨덴의 정밀 기술. 드라이 디스커넥트 커플링, 비상 분리 시스템, 전 세계 35,000회 이상의 성공적인 이송 실적."
       hero_subtitle: "35,000회 이상의 성공적인 LNG 이송"
       overview: "MannTek은 1977년부터 유압 위험을 제거하는 질소 기반 시스템으로 LNG 이송 산업을 선도해 왔습니다. SIL2 인증 및 ISO 21593 준수로, MannTek 시스템은 안전한 LNG 이송의 글로벌 표준입니다."
@@ -159,7 +164,7 @@ kr:
       subtitle: "Jason Bourmount가 LNG 극저온 파트너로서 차별화되는 이유"
       items:
         partnerships:
-          title: "세계적 수준의 OEM 파트너십"
+          title: "세계적 수준의 파트너십"
           description: "Vanzetti Engineering과 MannTek의 독점 에이전트로서, 수십 년간 검증된 우수성을 지닌 세계 최고의 극저온 장비 제조사에 대한 직접적인 접근을 제공합니다."
         support:
           title: "풀사이클 프로젝트 지원"
@@ -211,12 +216,12 @@ kr:
   about:
     hero:
       title: "회사소개"
-      subtitle: "세계적 수준의 유럽 극저온 기술과 아시아 해양 산업의 가교"
+      subtitle: "세계적 수준의 유럽 극저온 기술과 해양·산업 분야의 가교"
     story:
       label: "회사 이야기"
       title: "회사소개"
       paragraph_1: "Jason Bourmount는 한국과 일본에서 Vanzetti Engineering(이탈리아)과 MannTek(스웨덴)의 독점 영업 및 서비스 대리점입니다."
-      paragraph_2: "해양, 산업 및 에너지 분야를 위한 극저온 펌프 시스템과 LNG 이송 솔루션을 전문으로 합니다. 유럽 OEM 전문성과 빠르게 확장하는 아시아 LNG 시장 사이의 격차를 해소합니다."
+      paragraph_2: "해양, 산업 및 에너지 분야를 위한 극저온 펌프 시스템과 LNG 이송 솔루션을 전문으로 합니다. 유럽 OEM 전문성과 빠르게 확장하는 국제 LNG 시장 사이의 격차를 해소합니다."
       paragraph_3: "기술적 우수성과 고객 서비스에 대한 헌신으로, 초기 상담부터 지속적인 유지보수까지 모든 프로젝트가 최고의 국제 표준을 충족하도록 보장합니다."
       partners_label: "독점 파트너"
     values:
@@ -249,13 +254,19 @@ kr:
           transfers: "35,000회+ 이송"
     coverage:
       title: "서비스 지역"
-      subtitle: "한국과 일본 전역의 포괄적인 영업, 설치 및 A/S 지원"
+      subtitle: "전 세계 포괄적인 영업, 설치 및 A/S 지원"
       korea:
         title: "한국"
-        description: "현대, 삼성, 대우, STX 등 주요 조선소와 항만 전역에 걸친 전체 서비스 커버리지. 신조 프로젝트 및 선대 유지보수에 대한 직접 지원."
+        description: "현대, 삼성, 한화 등 주요 조선소와 항만 전역에 걸친 전체 서비스 커버리지. 신조 프로젝트 및 선대 유지보수에 대한 직접 지원."
       japan:
         title: "일본"
         description: "일본 조선소, LNG 터미널, 해운 사업자를 위한 서비스 커버리지. 해양 및 육상 LNG 인프라 프로젝트 지원."
+      china:
+        title: "중국"
+        description: "중국 주요 조선소와의 극저온 펌프 공급 및 기술 지원 파트너십. 중국 LNG 추진 선박 시장의 성장에 맞춘 적극적인 사업 확대."
+      global:
+        title: "미주 & 유럽"
+        description: "미국 및 유럽 전역 고객을 위한 A/S 및 기술 지원. 전 세계 설치 장비에 대한 현장 커미셔닝, 유지보수, 부품 공급 서비스 제공."
     expertise:
       title: "전문 분야"
       fgss:

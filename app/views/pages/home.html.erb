@@ -2,7 +2,7 @@
 <% meta_description t("meta.home.description") %>
 
 <% content_for :head do %>
-  <link rel="preload" as="image" href="<%= asset_path('hero-bg2.jpg') %>">
+  <link rel="preload" as="video" href="<%= asset_path('hero-video.webm') %>">
 <% end %>
 
 <div data-controller="scroll-animation">
@@ -11,21 +11,26 @@
     SECTION 1 — HERO (full viewport)
     ═══════════════════════════════════════════════════════════════ %>
 <section class="relative min-h-screen flex items-center justify-center bg-navy overflow-hidden">
-  <%= image_tag "hero-bg2.jpg",
-      alt: "",
-      class: "absolute inset-0 w-full h-full object-cover",
-      loading: "eager",
-      decoding: "async",
-      fetchpriority: "high",
-      aria: { hidden: true } %>
+  <%# MP4 video background with fallback image %>
+  <video autoplay muted loop playsinline
+         poster="<%= asset_path('hero-bg2.jpg') %>"
+         class="absolute inset-0 w-full h-full object-cover"
+         aria-hidden="true">
+    <source src="<%= asset_path('hero-video.webm') %>" type="video/webm">
+    <source src="<%= asset_path('hero-video.mp4') %>" type="video/mp4">
+  </video>
   <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-navy/60 to-navy/90"></div>
   <div class="relative z-10 max-w-[1200px] mx-auto px-4 sm:px-6 text-center">
     <h1 class="text-4xl md:text-5xl lg:text-[48px] font-bold text-white leading-tight mb-6">
       <%= t("home.hero.title") %>
     </h1>
-    <p class="text-lg md:text-xl text-white/80 max-w-3xl mx-auto mb-10">
-      <%= t("home.hero.subtitle") %>
-    </p>
+    <% if t("home.hero.subtitle").present? %>
+      <p class="text-lg md:text-xl text-white/80 max-w-3xl mx-auto mb-10">
+        <%= t("home.hero.subtitle") %>
+      </p>
+    <% else %>
+      <div class="mb-10"></div>
+    <% end %>
     <div class="flex flex-col sm:flex-row gap-4 justify-center">
       <%= link_to t("home.hero.cta_products"), products_path, class: "btn-primary text-lg" %>
       <%= link_to t("home.hero.cta_contact"), contact_path, class: "btn-outline text-lg" %>
@@ -50,12 +55,15 @@
         <span class="text-ice-blue font-semibold text-sm uppercase tracking-wider mb-3 block">
           <%= t("home.intro.label") %>
         </span>
-        <h2 class="section-title"><%= t("home.intro.title") %></h2>
         <p class="text-gray-600 leading-relaxed mb-4">
           <%= t("home.intro.paragraph_1") %>
         </p>
-        <p class="text-gray-600 leading-relaxed">
+        <p class="text-gray-600 leading-relaxed mb-8">
           <%= t("home.intro.paragraph_2") %>
+        </p>
+        <h2 class="text-2xl lg:text-3xl font-bold text-warm-orange mb-4"><%= t("home.intro.title") %></h2>
+        <p class="text-ice-blue leading-relaxed">
+          <%= t("home.intro.paragraph_3") %>
         </p>
       </div>
       <%= image_tag "about-intro.jpg",
@@ -83,7 +91,8 @@
         <span class="text-ice-blue text-sm font-semibold uppercase tracking-wider">
           <%= t("home.partners.vanzetti.category") %>
         </span>
-        <h3 class="text-xl font-bold text-navy mt-2 mb-3">Vanzetti Engineering</h3>
+        <h3 class="text-xl font-bold text-navy mt-2 mb-1">Vanzetti Engineering</h3>
+        <p class="text-xs text-teal font-semibold mb-3"><%= t("home.partners.vanzetti.partner_scope") %></p>
         <p class="text-gray-600 text-sm leading-relaxed mb-4">
           <%= t("home.partners.vanzetti.description") %>
         </p>
@@ -99,7 +108,8 @@
         <span class="text-ice-blue text-sm font-semibold uppercase tracking-wider">
           <%= t("home.partners.manntek.category") %>
         </span>
-        <h3 class="text-xl font-bold text-navy mt-2 mb-3">MannTek</h3>
+        <h3 class="text-xl font-bold text-navy mt-2 mb-1">MannTek</h3>
+        <p class="text-xs text-teal font-semibold mb-3"><%= t("home.partners.manntek.partner_scope") %></p>
         <p class="text-gray-600 text-sm leading-relaxed mb-4">
           <%= t("home.partners.manntek.description") %>
         </p>
