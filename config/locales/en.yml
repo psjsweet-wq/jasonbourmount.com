@@ -68,6 +68,7 @@ en:
       paragraph_1: "Jason Bourmount is a global leader in cryogenic pumping and transferring technology. We offer a broad portfolio of the cryogenic equipment and services that help customers in the on-shore and marine industries to improve customer's process them more efficiently. We deliver trusted, high-quality solutions worldwide."
       paragraph_2: "We help shape a better future for industry and life."
       paragraph_3: "At Jason Bourmount, we build trusted partnership to empower our valuable customers with reliable cryogenic solution and automation technology."
+      paragraph_4: "As the exclusive agent of Vanzetti Engineering in Korea and Japan, and MannTek in Korea, we bridge world-class European technology with local expertise."
     partners:
       title: "Our Principals"
       explore: "Explore Products"
@@ -216,19 +217,21 @@ en:
   about:
     hero:
       title: "About Us"
-      subtitle: "Bridging world-class European cryogenic technology with maritime and industrial excellence"
+      subtitle: "Bridging world-class cryogenic pumping and transferring technology with maritime and industrial excellence"
     story:
-      label: "Our Story"
+      label: "Who We Are"
       title: "Who We Are"
-      paragraph_1: "Jason Bourmount is the exclusive sales and service representative for Vanzetti Engineering (Italy) and MannTek (Sweden) in Korea and Japan."
-      paragraph_2: "We specialize in cryogenic pump systems and LNG transfer solutions for the maritime, industrial, and energy sectors. Our team bridges the gap between European OEM expertise and the rapidly expanding international LNG market."
-      paragraph_3: "With a commitment to technical excellence and customer service, we ensure that every project — from initial consultation to ongoing maintenance — meets the highest international standards."
+      paragraph_1: "Jason Bourmount is a global leader in cryogenic pumping and transferring technology. We offer a broad portfolio of the cryogenic equipment and services that help customers in the on-shore and marine industries to improve customer's process them more efficiently. We deliver trusted, high-quality solutions worldwide."
+      paragraph_2: "We help shape a better future for industry and life."
+      business_title: "Our Business, Our Partner"
+      business_paragraph_1: "At Jason Bourmount, we build trusted partnership to empower our valuable customers with reliable cryogenic solution and automation technology."
+      business_paragraph_2: "We help shape a better future for industry and life."
       partners_label: "Exclusive Partners"
     values:
       title: "Our Core Values"
       reliability:
         title: "Reliability"
-        description: "Proven equipment and consistent service delivery across every project, backed by decades of OEM heritage."
+        description: "Proven equipment and consistent service delivery across every project, backed by decades of heritage."
       safety:
         title: "Safety"
         description: "SIL2 certified systems and rigorous safety protocols ensure the highest standards in every LNG operation."
@@ -237,7 +240,7 @@ en:
         description: "Deep technical knowledge of cryogenic systems, marine regulations, and LNG infrastructure across Korea and Japan."
       partnership:
         title: "Partnership"
-        description: "Long-term relationships with customers, shipyards, and OEMs built on trust, transparency, and mutual success."
+        description: "Long-term relationships with customers, shipyards, and partners built on trust, transparency, and mutual success."
     partnerships:
       title: "Our Principals"
       vanzetti:
