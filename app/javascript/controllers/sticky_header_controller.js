@@ -9,7 +9,7 @@ import { Controller } from "@hotwired/stimulus"
  * Values: threshold (Number, default: 50)
  */
 export default class extends Controller {
-  static targets = ["header", "logo", "navLink", "langLink", "langDivider", "hamburger", "scrim"]
+  static targets = ["header", "logoWhite", "logoDark", "navLink", "langLink", "langDivider", "hamburger", "scrim"]
   static values = { threshold: { type: Number, default: 50 } }
 
   connect() {
@@ -30,12 +30,12 @@ export default class extends Controller {
     this.headerTarget.classList.toggle("shadow-md", scrolled)
     this.headerTarget.classList.toggle("bg-transparent", !scrolled)
 
-    // Logo: invert filter (white) when transparent, normal (dark) when scrolled
-    if (this.hasLogoTarget) {
-      this.logoTarget.classList.toggle("brightness-0", !scrolled)
-      this.logoTarget.classList.toggle("invert", !scrolled)
-      this.logoTarget.classList.toggle("contrast-200", !scrolled)
-      this.logoTarget.classList.toggle("drop-shadow-[0_0_8px_rgba(255,255,255,0.4)]", !scrolled)
+    // Logo: swap white/dark logo images based on scroll state
+    if (this.hasLogoWhiteTarget) {
+      this.logoWhiteTarget.classList.toggle("opacity-0", scrolled)
+    }
+    if (this.hasLogoDarkTarget) {
+      this.logoDarkTarget.classList.toggle("opacity-0", !scrolled)
     }
 
     // Desktop nav links: white on transparent, gray-700 on scrolled
