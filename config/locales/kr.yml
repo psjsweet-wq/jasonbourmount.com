@@ -55,10 +55,10 @@ kr:
     contact: "문의"
   cta:
     title: "다음 LNG 프로젝트를 논의할 준비가 되셨나요?"
-    subtitle: "LNG 극저온 장비에 대해 문의해 주세요."
+    subtitle: "LNG Cryogenic 장비에 대해 문의사항이 있으십니까?"
   home:
     hero:
-      title: "신뢰받는 LNG 극저온 파트너"
+      title: "Your Trusted LNG Cryogenic Partner"
       subtitle: ""
       cta_products: "제품 보기"
       cta_contact: "문의하기"
@@ -72,11 +72,11 @@ kr:
       title: "파트너사"
       explore: "제품 보기"
       vanzetti:
-        category: "극저온 펌프"
+        category: "Cryogenic Pump"
         partner_scope: "한국과 일본의 독점 파트너"
         description: "1984년부터 이어온 이탈리아 엔지니어링의 우수성. LNG 해양 FGSS, 벙커링 및 산업용 수중·왕복동 극저온 펌프."
       manntek:
-        category: "LNG 이송 시스템"
+        category: "LNG Transfer System"
         partner_scope: "한국의 독점 파트너"
         description: "1977년부터 이어온 스웨덴의 정밀 기술. 드라이 디스커넥트 커플링, 비상 분리 시스템, 35,000회 이상의 성공적인 LNG 이송 실적."
     numbers:
@@ -174,7 +174,7 @@ kr:
           description: "200척 이상의 선박 프로젝트와 35,000회 이상의 성공적인 LNG 이송에 참여한 경험으로, 모든 프로젝트에 비교할 수 없는 전문성을 제공합니다."
         expertise:
           title: "현지 전문성, 글로벌 표준"
-          description: "한국과 일본의 해양 규정에 대한 깊은 이해와 유럽 엔지니어링 표준의 결합으로 국경을 넘는 원활한 프로젝트 수행을 보장합니다."
+          description: "각국의 해양 규정에 대한 깊은 이해와 유럽 엔지니어링 표준의 결합으로 국경을 넘는 원활한 프로젝트 수행을 보장합니다."
     types:
       project_based:
         title: "프로젝트 기반 지원"
@@ -186,7 +186,7 @@ kr:
       title: "서비스 분야"
       sales:
         title: "영업 및 공급"
-        description: "극저온 펌프 및 LNG 이송 시스템의 장비 선정 컨설팅, 견적, 조달 및 납품."
+        description: "Cryogenic Pump 및 LNG Transfer System의 장비 선정 컨설팅, 견적, 조달 및 납품."
       installation:
         title: "설치"
         description: "적절한 장비 장착 및 통합을 위한 현장 설치 감독 및 기술 지도."
