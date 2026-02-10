@@ -25,7 +25,7 @@ products:
         - "1분 미만의 연결 시간"
         - "무누출 드라이 분리"
         - "-196°C 극저온 서비스 대응"
-    image: "products/dcc.png"
+    image: "products/dcc.webp"
 
   - id: perc
     name: "PERC (Powered Emergency Release Coupling)"
@@ -53,7 +53,7 @@ products:
         - "질소 구동 작동 (유압 불필요)"
         - "자동 비상 분리"
         - "환경 위험 제로"
-    image: "products/perc.jpg"
+    image: "products/perc.webp"
 
   - id: cbc
     name: "CBC (Cryogenic Breakaway Coupling)"
@@ -80,7 +80,7 @@ products:
         - "과부하 시 자동 분리"
         - "호스 손상 및 누출 방지"
         - "신속한 재연결 가능"
-    image: "products/cbc.png"
+    image: "products/cbc.webp"
 
   - id: vsd
     name: "VSD (Valve Shut-off Device)"
@@ -107,7 +107,7 @@ products:
         - "정밀한 밸브 위치 피드백"
         - "통합 안전 로직"
         - "모든 MannTek 시스템과 호환"
-    image: "products/vsd.png"
+    image: "products/vsd.webp"
 
   - id: hpn2
     name: "HPN2 PLC Control System"
@@ -134,7 +134,7 @@ products:
         - "Siemens PLC 플랫폼"
         - "완전한 시스템 통합"
         - "원격 모니터링 기능"
-    image: "products/hpn2.png"
+    image: "products/hpn2.webp"
 
   - id: hose_accessories
     name: "LNG Transfer Hose & Accessories"
@@ -161,4 +161,4 @@ products:
         - "해양 및 육상 적용"
         - "유연한 스위블 조인트 설계"
         - "전체 부속품 라인업"
-    image: "products/hose_accessories.jpg"
+    image: "products/hose_accessories.webp"
