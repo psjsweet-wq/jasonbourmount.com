@@ -126,17 +126,19 @@
 <section id="process" data-anchor-nav-target="section" class="py-20 lg:py-24 bg-light-gray">
   <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
     <h2 class="section-title text-center mb-16" data-scroll-animation-target="item"><%= t("services.process.title") %></h2>
-    <div class="flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-0" data-scroll-animation-target="item">
-      <% steps = %w[inquiry engineering supply coordination installation commissioning sea_trial warranty maintenance] %>
+    <% steps = %w[inquiry engineering supply coordination installation commissioning sea_trial warranty maintenance] %>
+    <div class="flex flex-col md:flex-row items-start md:items-start gap-4 md:gap-0" data-scroll-animation-target="item">
       <% steps.each_with_index do |step, i| %>
         <div class="flex md:flex-col items-center gap-3 md:gap-2 text-center group md:w-[calc(100%/9)] md:shrink-0">
           <div class="w-12 h-12 rounded-full bg-white border-2 border-teal flex items-center justify-center text-teal font-bold text-sm group-hover:bg-teal group-hover:text-white transition-colors duration-300 shrink-0">
             <%= i + 1 %>
           </div>
-          <p class="text-xs font-medium text-navy text-center leading-tight"><%= t("services.process.steps.#{step}").html_safe %></p>
+          <p class="text-xs font-medium text-navy text-center leading-tight min-h-[2rem] flex items-start justify-center"><%= t("services.process.steps.#{step}").html_safe %></p>
         </div>
         <% if i < steps.size - 1 %>
-          <div class="hidden md:block flex-1 h-0.5 bg-teal/30 -mx-2"></div>
+          <div class="hidden md:flex flex-1 items-center -mx-2" style="margin-top: 1.25rem;">
+            <div class="w-full h-0.5 bg-teal/30"></div>
+          </div>
           <div class="block md:hidden w-0.5 h-6 bg-teal/30 ml-6"></div>
         <% end %>
       <% end %>

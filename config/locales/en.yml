@@ -122,11 +122,11 @@ en:
       manntek_label: "MannTek"
       manntek_detail: "Appointed as exclusive representative for Korea"
     why:
-      title: "Why Jason Bourmount"
+      title: "Why Jason Bourmount?"
       subtitle: "What makes us the right partner for your cryogenic project"
       local:
-        title: "Local Expertise"
-        description: "Deep understanding of Korean and Japanese markets with established industry networks and regulatory knowledge."
+        title: "Experts Familiar with Global Standards"
+        description: "Our team brings hands-on experience with international maritime regulations and European engineering standards, ensuring reliable project execution worldwide."
       direct:
         title: "Direct Factory Access"
         description: "As an exclusive representative, we provide direct communication with manufacturers for faster response and customized solutions."
@@ -208,8 +208,8 @@ en:
           title: "Control System Manufacturing"
           description: "We design and manufacture custom control systems for cryogenic applications, delivering integrated solutions that ensure reliable operation across marine and industrial environments."
         expertise:
-          title: "Local Expertise, Global Standards"
-          description: "Deep understanding of Korean and Japanese maritime regulations combined with European engineering standards ensures seamless project execution across borders."
+          title: "Experts Familiar with Global Standards"
+          description: "Our team brings hands-on experience with international maritime regulations and European engineering standards, ensuring reliable project execution worldwide."
     types:
       project_based:
         title: "Project-Based Support"
