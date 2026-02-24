@@ -91,7 +91,7 @@
   <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
     <h2 class="section-title text-center mb-12" data-scroll-animation-target="item"><%= t("services.fields.title") %></h2>
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" data-scroll-animation-target="item">
-      <% %w[sales installation commissioning after_sales pmo training].each do |field| %>
+      <% %w[sales pmo installation commissioning after_sales training].each do |field| %>
         <div class="bg-white border border-gray-100 rounded-xl p-6 border-l-4 border-l-teal hover:shadow-lg transition-shadow duration-300">
           <div class="w-10 h-10 bg-teal/10 rounded-lg flex items-center justify-center mb-3">
             <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -127,7 +127,7 @@
   <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
     <h2 class="section-title text-center mb-16" data-scroll-animation-target="item"><%= t("services.process.title") %></h2>
     <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 md:gap-0" data-scroll-animation-target="item">
-      <% steps = %w[inquiry consultation supply installation commissioning sea_trial warranty maintenance] %>
+      <% steps = %w[inquiry engineering supply coordination installation commissioning sea_trial warranty maintenance] %>
       <% steps.each_with_index do |step, i| %>
         <div class="flex md:flex-col items-center gap-3 md:gap-2 text-center group">
           <div class="w-12 h-12 rounded-full bg-white border-2 border-teal flex items-center justify-center text-teal font-bold text-sm group-hover:bg-teal group-hover:text-white transition-colors duration-300 shrink-0">

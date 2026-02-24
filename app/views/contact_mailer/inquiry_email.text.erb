@@ -1,0 +1,23 @@
+==========================================
+JASON BOURMOUNT — New Contact Inquiry
+==========================================
+
+INQUIRY DETAILS
+---
+
+Name:             <%= @name %>
+Email:            <%= @email %>
+<% if @company.present? %>Company:          <%= @company %>
+<% end %><% if @phone.present? %>Phone:            <%= @phone %>
+<% end %>Country:          <%= @country&.capitalize %>
+Inquiry Type:     <%= @inquiry_type&.titleize %>
+<% if @product_interest.present? %>Product Interest:  <%= @product_interest&.titleize %>
+<% end %>
+MESSAGE
+---
+
+<%= @message %>
+
+---
+Reply directly to this email to respond to <%= @name %> at <%= @email %>.
+This email was sent from the contact form at jasonbourmount.com

@@ -12,7 +12,54 @@
       <%= link_to t("breadcrumb.home"), root_path, class: "hover:text-white" %> /
       <span class="text-white/80"><%= t("breadcrumb.products") %></span>
     </nav>
-    <h1 class="text-4xl lg:text-5xl font-bold text-white"><%= t("nav.products") %></h1>
+    <h1 class="text-4xl lg:text-5xl font-bold text-white"><%= t("nav.principals") %></h1>
+  </div>
+</section>
+
+<%# ═══════════════════════════════════════════════════════════════
+    PARTNERSHIP TIMELINE
+    ═══════════════════════════════════════════════════════════════ %>
+<section class="py-16 lg:py-20 bg-white">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <div class="text-center mb-12" data-scroll-animation-target="item">
+      <h2 class="section-title"><%= t("products.timeline.title") %></h2>
+      <p class="text-gray-500 max-w-2xl mx-auto"><%= t("products.timeline.subtitle") %></p>
+    </div>
+
+    <%# Left color-bar cards %>
+    <div class="flex flex-col gap-6 max-w-2xl mx-auto" data-scroll-animation-target="item">
+      <%# Vanzetti Card %>
+      <div class="relative flex bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden">
+        <div class="w-1.5 bg-teal shrink-0"></div>
+        <div class="flex-1 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
+          <div class="shrink-0">
+            <span class="text-teal/40 text-[10px] font-semibold uppercase tracking-widest">Since</span>
+            <p class="text-teal font-bold text-3xl leading-none -mt-0.5"><%= t("products.timeline.vanzetti_year") %></p>
+          </div>
+          <div class="hidden sm:block w-px h-12 bg-gray-100"></div>
+          <div>
+            <h3 class="text-lg font-bold text-navy mb-1"><%= t("products.timeline.vanzetti_label") %></h3>
+            <p class="text-gray-500 text-sm leading-relaxed"><%= t("products.timeline.vanzetti_detail") %></p>
+          </div>
+        </div>
+      </div>
+
+      <%# MannTek Card %>
+      <div class="relative flex bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden">
+        <div class="w-1.5 bg-ice-blue shrink-0"></div>
+        <div class="flex-1 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
+          <div class="shrink-0">
+            <span class="text-ice-blue/40 text-[10px] font-semibold uppercase tracking-widest">Since</span>
+            <p class="text-ice-blue font-bold text-3xl leading-none -mt-0.5"><%= t("products.timeline.manntek_year") %></p>
+          </div>
+          <div class="hidden sm:block w-px h-12 bg-gray-100"></div>
+          <div>
+            <h3 class="text-lg font-bold text-navy mb-1"><%= t("products.timeline.manntek_label") %></h3>
+            <p class="text-gray-500 text-sm leading-relaxed"><%= t("products.timeline.manntek_detail") %></p>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -28,8 +75,7 @@
     <span class="text-ice-blue text-xs font-semibold uppercase tracking-widest mb-2"><%= t("products.vanzetti.category") %></span>
     <h2 class="text-2xl lg:text-3xl font-bold text-white mb-1">Vanzetti Engineering</h2>
     <p class="text-sm text-teal font-semibold mb-4"><%= t("products.vanzetti.partner_scope") %></p>
-    <p class="text-white/70 text-sm leading-relaxed mb-6"><%= t("products.vanzetti.description") %></p>
-    <%= link_to t("products.explore_products"), products_vanzetti_path, class: "btn-primary self-start" %>
+    <p class="text-white/70 text-sm leading-relaxed"><%= t("products.vanzetti.description") %></p>
   </div>
   <%# MannTek (ice blue) %>
   <div class="bg-ice-blue p-10 lg:p-16 flex flex-col justify-center">
@@ -39,53 +85,60 @@
     <span class="text-white/80 text-xs font-semibold uppercase tracking-widest mb-2"><%= t("products.manntek.category") %></span>
     <h2 class="text-2xl lg:text-3xl font-bold text-white mb-1">MannTek</h2>
     <p class="text-sm text-white/80 font-semibold mb-4"><%= t("products.manntek.partner_scope") %></p>
-    <p class="text-white/70 text-sm leading-relaxed mb-6"><%= t("products.manntek.description") %></p>
-    <%= link_to t("products.explore_products"), products_manntek_path, class: "btn-outline self-start" %>
+    <p class="text-white/70 text-sm leading-relaxed"><%= t("products.manntek.description") %></p>
   </div>
 </section>
 
 <%# ═══════════════════════════════════════════════════════════════
-    PRODUCT LINEUP
+    WHY JASON BOURMOUNT
     ═══════════════════════════════════════════════════════════════ %>
-<section class="py-20 lg:py-24 bg-white">
+<section class="py-16 lg:py-20 bg-light-gray">
   <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
-    <h2 class="section-title text-center mb-12" data-scroll-animation-target="item"><%= t("products.lineup.title") %></h2>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-12" data-scroll-animation-target="item">
-      <%# Vanzetti Column %>
-      <div>
-        <h3 class="text-lg font-bold text-navy mb-6 flex items-center gap-2">
-          <span class="w-2 h-2 bg-teal rounded-full"></span>
-          Vanzetti Engineering
-        </h3>
-        <ul class="space-y-4">
-          <% @vanzetti_products.each do |product| %>
-            <li class="flex items-start gap-3">
-              <span class="w-2 h-2 bg-teal rounded-full mt-2 shrink-0"></span>
-              <div>
-                <p class="font-semibold text-navy"><%= product["name"] %></p>
-                <p class="text-sm text-gray-500"><%= product_text(product, "category") %></p>
-              </div>
-            </li>
-          <% end %>
-        </ul>
+    <div class="text-center mb-12" data-scroll-animation-target="item">
+      <h2 class="section-title"><%= t("products.why.title") %></h2>
+      <p class="text-gray-500 max-w-2xl mx-auto"><%= t("products.why.subtitle") %></p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-scroll-animation-target="item">
+      <%# Local Expertise %>
+      <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
+        <div class="w-10 h-10 bg-teal/10 rounded-lg flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+        </div>
+        <h3 class="font-bold text-navy mb-2"><%= t("products.why.local.title") %></h3>
+        <p class="text-gray-500 text-sm leading-relaxed"><%= t("products.why.local.description") %></p>
       </div>
-      <%# MannTek Column %>
-      <div>
-        <h3 class="text-lg font-bold text-navy mb-6 flex items-center gap-2">
-          <span class="w-2 h-2 bg-ice-blue rounded-full"></span>
-          MannTek
-        </h3>
-        <ul class="space-y-4">
-          <% @manntek_products.each do |product| %>
-            <li class="flex items-start gap-3">
-              <span class="w-2 h-2 bg-ice-blue rounded-full mt-2 shrink-0"></span>
-              <div>
-                <p class="font-semibold text-navy"><%= product["name"] %></p>
-                <p class="text-sm text-gray-500"><%= product_text(product, "category") %></p>
-              </div>
-            </li>
-          <% end %>
-        </ul>
+      <%# Direct Factory Access %>
+      <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
+        <div class="w-10 h-10 bg-ice-blue/10 rounded-lg flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-ice-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+          </svg>
+        </div>
+        <h3 class="font-bold text-navy mb-2"><%= t("products.why.direct.title") %></h3>
+        <p class="text-gray-500 text-sm leading-relaxed"><%= t("products.why.direct.description") %></p>
+      </div>
+      <%# Full-Cycle Support %>
+      <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
+        <div class="w-10 h-10 bg-teal/10 rounded-lg flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+          </svg>
+        </div>
+        <h3 class="font-bold text-navy mb-2"><%= t("products.why.fullcycle.title") %></h3>
+        <p class="text-gray-500 text-sm leading-relaxed"><%= t("products.why.fullcycle.description") %></p>
+      </div>
+      <%# Proven Track Record %>
+      <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
+        <div class="w-10 h-10 bg-ice-blue/10 rounded-lg flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-ice-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <h3 class="font-bold text-navy mb-2"><%= t("products.why.proven.title") %></h3>
+        <p class="text-gray-500 text-sm leading-relaxed"><%= t("products.why.proven.description") %></p>
       </div>
     </div>
   </div>

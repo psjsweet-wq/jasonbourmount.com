@@ -31,10 +31,6 @@
     <% else %>
       <div class="mb-10"></div>
     <% end %>
-    <div class="flex flex-col sm:flex-row gap-4 justify-center">
-      <%= link_to t("home.hero.cta_products"), products_path, class: "btn-primary text-lg" %>
-      <%= link_to t("home.hero.cta_contact"), contact_path, class: "btn-outline text-lg" %>
-    </div>
   </div>
   <%# Scroll arrow %>
   <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
@@ -49,30 +45,23 @@
     ═══════════════════════════════════════════════════════════════ %>
 <section class="py-20 lg:py-24 bg-white">
   <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
-    <div class="grid grid-cols-1 lg:grid-cols-[55%_45%] gap-12 items-center"
-         data-scroll-animation-target="item">
-      <div>
-        <span class="text-ice-blue font-semibold text-xl lg:text-2xl uppercase tracking-wider mb-3 block">
-          <%= t("home.intro.label") %>
-        </span>
-        <p class="text-gray-600 leading-relaxed mb-4">
-          <%= t("home.intro.paragraph_1") %>
-        </p>
-        <p class="text-gray-600 leading-relaxed mb-8">
-          <%= t("home.intro.paragraph_2") %>
-        </p>
-        <h2 class="text-2xl lg:text-3xl font-bold text-navy mb-4"><%= t("home.intro.title") %></h2>
-        <p class="text-ice-blue leading-relaxed mb-4">
-          <%= t("home.intro.paragraph_3") %>
-        </p>
-        <p class="text-ice-blue leading-relaxed">
-          <%= t("home.intro.paragraph_4") %>
-        </p>
-      </div>
-      <%= image_tag "about-intro.jpg",
-          alt: "Jason Bourmount — LNG cryogenic equipment",
-          class: "aspect-[4/3] w-full object-cover rounded-xl",
-          loading: "lazy" %>
+    <div class="max-w-3xl mx-auto text-center" data-scroll-animation-target="item">
+      <span class="text-ice-blue font-semibold text-xl lg:text-2xl uppercase tracking-wider mb-3 block">
+        <%= t("home.intro.label") %>
+      </span>
+      <p class="text-gray-600 leading-relaxed mb-4">
+        <%= t("home.intro.paragraph_1") %>
+      </p>
+      <p class="text-gray-600 leading-relaxed mb-8">
+        <%= t("home.intro.paragraph_2") %>
+      </p>
+      <h2 class="text-2xl lg:text-3xl font-bold text-navy mb-4"><%= t("home.intro.title") %></h2>
+      <p class="text-ice-blue leading-relaxed mb-4">
+        <%= t("home.intro.paragraph_3") %>
+      </p>
+      <p class="text-ice-blue leading-relaxed">
+        <%= t("home.intro.paragraph_4") %>
+      </p>
     </div>
   </div>
 </section>
@@ -99,9 +88,6 @@
         <p class="text-gray-600 text-sm leading-relaxed mb-4">
           <%= t("home.partners.vanzetti.description") %>
         </p>
-        <%= link_to products_vanzetti_path, class: "text-ice-blue font-semibold text-sm hover:underline inline-flex items-center gap-1" do %>
-          <%= t("home.partners.explore") %> →
-        <% end %>
       </div>
       <%# MannTek Card %>
       <div class="card p-8 hover:-translate-y-1 transition-all duration-300">
@@ -116,9 +102,6 @@
         <p class="text-gray-600 text-sm leading-relaxed mb-4">
           <%= t("home.partners.manntek.description") %>
         </p>
-        <%= link_to products_manntek_path, class: "text-ice-blue font-semibold text-sm hover:underline inline-flex items-center gap-1" do %>
-          <%= t("home.partners.explore") %> →
-        <% end %>
       </div>
     </div>
   </div>
@@ -133,7 +116,7 @@
       <div>
         <p class="text-4xl lg:text-5xl font-bold text-white mb-2"
            data-controller="counter"
-           data-counter-target-value="8"
+           data-counter-target-value="10"
            data-counter-suffix-value="+">0</p>
         <p class="text-white/60 text-sm"><%= t("home.numbers.service") %></p>
       </div>

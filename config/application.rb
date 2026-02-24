@@ -7,7 +7,7 @@ require "active_model/railtie"
 # require "active_record/railtie"
 # require "active_storage/engine"
 require "action_controller/railtie"
-# require "action_mailer/railtie"
+require "action_mailer/railtie"
 # require "action_mailbox/engine"
 # require "action_text/engine"
 require "action_view/railtie"
@@ -36,7 +36,7 @@ module JasonBourmount
     # config.time_zone = "Central Time (US & Canada)"
     # config.eager_load_paths << Rails.root.join("extras")
 
-    config.i18n.available_locales = [:en, :kr]
+    config.i18n.available_locales = [:en]
     config.i18n.default_locale = :en
   end
 end
