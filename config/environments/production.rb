@@ -55,12 +55,14 @@ Rails.application.configure do
   config.action_mailer.raise_delivery_errors = true
   config.action_mailer.smtp_settings = {
     address: "smtp.gmail.com",
-    port: 587,
+    port: 465,
     domain: "jasonbourmount.com",
     user_name: Rails.application.credentials.dig(:gmail, :username),
     password: Rails.application.credentials.dig(:gmail, :password),
     authentication: "plain",
-    enable_starttls_auto: true
+    tls: true,
+    open_timeout: 10,
+    read_timeout: 10
   }
 
   # Enable DNS rebinding protection and other `Host` header attacks.
