@@ -41,27 +41,65 @@
 </section>
 
 <%# ═══════════════════════════════════════════════════════════════
-    SECTION 2 — COMPANY INTRO
+    SECTION 2 — COMPANY INTRO (Split Layout)
     ═══════════════════════════════════════════════════════════════ %>
-<section class="py-20 lg:py-24 bg-white">
+<section class="py-20 lg:py-28 bg-white">
   <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
-    <div class="max-w-3xl mx-auto text-center" data-scroll-animation-target="item">
-      <span class="text-ice-blue font-semibold text-xl lg:text-2xl uppercase tracking-wider mb-3 block">
-        <%= t("home.intro.label") %>
-      </span>
-      <p class="text-gray-600 leading-relaxed mb-4">
-        <%= t("home.intro.paragraph_1") %>
-      </p>
-      <p class="text-gray-600 leading-relaxed mb-8">
-        <%= t("home.intro.paragraph_2") %>
-      </p>
-      <h2 class="text-2xl lg:text-3xl font-bold text-navy mb-4"><%= t("home.intro.title") %></h2>
-      <p class="text-ice-blue leading-relaxed mb-4">
-        <%= t("home.intro.paragraph_3") %>
-      </p>
-      <p class="text-ice-blue leading-relaxed">
-        <%= t("home.intro.paragraph_4") %>
-      </p>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+
+      <%# Left — Who We Are %>
+      <div data-scroll-animation-target="item">
+        <h2 class="text-2xl lg:text-3xl font-bold text-navy mb-3">
+          <%= t("home.intro.label") %>
+        </h2>
+        <div class="w-12 h-1 bg-ice-blue rounded-full mb-6"></div>
+        <p class="text-gray-700 text-lg leading-relaxed mb-4">
+          <%= t("home.intro.paragraph_1") %>
+        </p>
+        <p class="text-gray-500 leading-relaxed">
+          <%= t("home.intro.paragraph_2") %>
+        </p>
+      </div>
+
+      <%# Right — Our Business %>
+      <div data-scroll-animation-target="item">
+        <h2 class="text-2xl lg:text-3xl font-bold text-navy mb-3">
+          <%= t("home.intro.title") %>
+        </h2>
+        <p class="text-gray-600 leading-relaxed mb-8">
+          <%= t("home.intro.paragraph_3") %>
+        </p>
+
+        <%# 3 Pillar Cards %>
+        <div class="space-y-4">
+          <% %w[services control principals].each_with_index do |pillar, i| %>
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-light-gray/70 hover:bg-light-gray transition-colors duration-200">
+              <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-navy flex items-center justify-center mt-0.5">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <% case pillar %>
+                  <% when "services" %>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  <% when "control" %>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                  <% when "principals" %>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+                  <% end %>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-bold text-navy text-base mb-1">
+                  <%= t("home.intro.pillars.#{pillar}.title") %>
+                </h3>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                  <%= t("home.intro.pillars.#{pillar}.description") %>
+                </p>
+              </div>
+            </div>
+          <% end %>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>

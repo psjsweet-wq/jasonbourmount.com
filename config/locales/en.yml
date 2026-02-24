@@ -69,6 +69,16 @@ en:
       paragraph_2: "We help shape a better future for industry and life."
       paragraph_3: "At Jason Bourmount, we build trusted partnerships to empower our valuable customers with reliable cryogenic solutions and automation technology."
       paragraph_4: "As the exclusive representative of Vanzetti Engineering in Korea and Japan, and MannTek in Korea, we bridge world-class technology with local expertise."
+      pillars:
+        services:
+          title: "Services"
+          description: "Full-cycle project support from installation and commissioning to sea trials and after-sales maintenance"
+        control:
+          title: "Control Systems"
+          description: "Custom control system manufacturing and supply for cryogenic and marine applications"
+        principals:
+          title: "Principals"
+          description: "Exclusive representative of Vanzetti Engineering (KR/JP) and MannTek (KR)"
     partners:
       title: "Our Principals"
       explore: "Explore Products"
@@ -233,11 +243,11 @@ en:
         inquiry: "Inquiry"
         engineering: "Engineering"
         supply: "Supply"
-        coordination: "Project Coordination"
+        coordination: "Project<br>Coordination"
         installation: "Installation"
         commissioning: "Commissioning"
         sea_trial: "Sea Trial"
-        warranty: "Warranty Support"
+        warranty: "Warranty<br>Support"
         maintenance: "Maintenance"
   about:
     hero:
