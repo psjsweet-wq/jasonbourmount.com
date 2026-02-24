@@ -343,7 +343,7 @@ en:
       product_control: "Control System"
       message: "Message"
       submit: "Send Inquiry"
-      response_time: "We typically respond within 1 business day."
+      response_time: "You will receive the reply soon."
       error: "Please fill in all required fields."
     info:
       title: "Contact Information"
@@ -361,5 +361,5 @@ en:
       coming_soon: "Coming Soon"
     thank_you:
       title: "Thank You!"
-      message: "Your inquiry has been submitted successfully. We'll get back to you within 1 business day."
+      message: "Your inquiry has been submitted successfully. You will receive the reply soon."
       back: "Back to Home"
