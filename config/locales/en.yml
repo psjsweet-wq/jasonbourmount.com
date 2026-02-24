@@ -323,6 +323,7 @@ en:
       title: "Quick Downloads"
       catalog: "Product Catalog (PDF)"
       brochure: "Company Brochure (PDF)"
+      coming_soon: "Coming Soon"
     thank_you:
       title: "Thank You!"
       message: "Your inquiry has been submitted successfully. We'll get back to you within 1 business day."

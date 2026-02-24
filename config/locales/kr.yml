@@ -323,6 +323,7 @@ kr:
       title: "자료 다운로드"
       catalog: "제품 카탈로그 (PDF)"
       brochure: "회사 소개서 (PDF)"
+      coming_soon: "준비 중"
     thank_you:
       title: "감사합니다!"
       message: "문의가 성공적으로 접수되었습니다. 1영업일 이내에 답변드리겠습니다."

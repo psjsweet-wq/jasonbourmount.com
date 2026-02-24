@@ -3,7 +3,7 @@
   <div class="aspect-[16/10] bg-light-gray overflow-hidden">
     <% image_file = product["image"] || "products/#{product['id']}.webp" %>
     <%= image_tag image_file,
-        alt: product["name"],
+        alt: "#{product['name']} — #{product_text(product, 'category')}",
         class: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300",
         loading: "lazy" %>
   </div>

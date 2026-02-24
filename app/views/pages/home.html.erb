@@ -2,7 +2,7 @@
 <% meta_description t("meta.home.description") %>
 
 <% content_for :head do %>
-  <link rel="preload" as="video" href="<%= asset_path('hero-video.webm') %>">
+  <link rel="preload" as="image" href="<%= asset_path('hero-poster.jpg') %>">
 <% end %>
 
 <div data-controller="scroll-animation">
@@ -13,13 +13,13 @@
 <section class="relative min-h-screen flex items-center justify-center bg-navy overflow-hidden">
   <%# MP4 video background with fallback image %>
   <video autoplay muted loop playsinline
-         poster="<%= asset_path('hero-bg2.jpg') %>"
+         poster="<%= asset_path('hero-poster.jpg') %>"
          class="absolute inset-0 w-full h-full object-cover"
          aria-hidden="true">
     <source src="<%= asset_path('hero-video.webm') %>" type="video/webm">
     <source src="<%= asset_path('hero-video.mp4') %>" type="video/mp4">
   </video>
-  <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-navy/60 to-navy/90"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-navy/80 via-navy/50 to-navy/90"></div>
   <div class="relative z-10 max-w-[1200px] mx-auto px-4 sm:px-6 text-center">
     <h1 class="text-4xl md:text-5xl lg:text-[48px] font-bold text-white leading-tight mb-6">
       <%= t("home.hero.title") %>
@@ -127,7 +127,7 @@
 <%# ═══════════════════════════════════════════════════════════════
     SECTION 4 — KEY NUMBERS
     ═══════════════════════════════════════════════════════════════ %>
-<section class="py-20 lg:py-24 bg-navy">
+<section class="py-20 lg:py-24 bg-gradient-to-br from-navy via-navy-light to-navy">
   <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
     <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center" data-scroll-animation-target="item">
       <div>

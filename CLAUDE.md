@@ -14,6 +14,18 @@ Corporate brochure website for **Jason Bourmount** — exclusive Korean/Japanese
 - Product data: YAML files in `data/products/`
 - i18n: `config/locales/en.yml`, `kr.yml`
 
+## Ruby Environment
+- Ruby version manager: **rbenv**
+- Required Ruby: **3.4.8** (specified in `.ruby-version`)
+- Rails app directory: `jason_bourmount/`
+- All Ruby/Rails commands must run inside `jason_bourmount/`
+- Shell commands require rbenv initialization:
+```bash
+cd jason_bourmount && eval "$(rbenv init -)" && <command>
+```
+- Server start: `bin/rails server -p 3000`
+- Do NOT use system Ruby (`/usr/bin/ruby` = 2.6) — always verify with `ruby --version` showing 3.4.8
+
 ## Design System
 ```
 Colors:
