@@ -4,10 +4,15 @@ class ContactsController < ApplicationController
   def create
     if params[:name].present? && params[:email].present? && params[:message].present?
       begin
-        ContactMailer.inquiry_email(contact_params).deliver_now
+        gmail_user = Rails.application.credentials.dig(:gmail, :username)
+        Rails.logger.info "MAILER DEBUG: gmail_username=#{gmail_user.present? ? gmail_user[0..5] + '***' : 'NIL'}"
+        Rails.logger.info "MAILER DEBUG: gmail_password=#{Rails.application.credentials.dig(:gmail, :password).present? ? 'SET' : 'NIL'}"
+        response = ContactMailer.inquiry_email(contact_params).deliver_now
+        Rails.logger.info "MAILER DEBUG: delivery response=#{response.inspect}"
         redirect_to thank_you_contact_path(locale: I18n.locale)
       rescue => e
-        Rails.logger.error "Contact email failed: #{e.message}"
+        Rails.logger.error "Contact email failed: #{e.class} - #{e.message}"
+        Rails.logger.error e.backtrace.first(5).join("\n")
         flash.now[:error] = "Failed to send your message. Please try again or email us directly at sales@jasonbourmount.com."
         render :new, status: :unprocessable_entity
       end
