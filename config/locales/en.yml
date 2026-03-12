@@ -243,11 +243,11 @@ en:
         inquiry: "Inquiry"
         engineering: "Engineering"
         supply: "Supply"
-        coordination: "Project<br>Coordination"
+        coordination_html: "Project<br>Coordination"
         installation: "Installation"
         commissioning: "Commissioning"
         sea_trial: "Sea Trial"
-        warranty: "Warranty<br>Support"
+        warranty_html: "Warranty<br>Support"
         maintenance: "Maintenance"
   about:
     hero:

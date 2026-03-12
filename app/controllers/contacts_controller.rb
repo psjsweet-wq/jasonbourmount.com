@@ -2,10 +2,16 @@ class ContactsController < ApplicationController
   def new; end
 
   def create
+    # Honeypot spam check — bots fill this hidden field, real users don't
+    if params[:website].present?
+      redirect_to thank_you_contact_path
+      return
+    end
+
     if params[:name].present? && params[:email].present? && params[:message].present?
       begin
         send_inquiry_via_sendgrid(contact_params)
-        redirect_to thank_you_contact_path(locale: I18n.locale)
+        redirect_to thank_you_contact_path
       rescue => e
         Rails.logger.error "Contact email failed: #{e.class} - #{e.message}"
         Rails.logger.error e.backtrace.first(5).join("\n")

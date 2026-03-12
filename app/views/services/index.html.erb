@@ -133,7 +133,8 @@
           <div class="w-12 h-12 rounded-full bg-white border-2 border-teal flex items-center justify-center text-teal font-bold text-sm group-hover:bg-teal group-hover:text-white transition-colors duration-300 shrink-0">
             <%= i + 1 %>
           </div>
-          <p class="text-xs font-medium text-navy text-center leading-tight min-h-[2rem] flex items-start justify-center"><%= t("services.process.steps.#{step}").html_safe %></p>
+          <% step_key = I18n.exists?("services.process.steps.#{step}_html") ? "services.process.steps.#{step}_html" : "services.process.steps.#{step}" %>
+          <p class="text-xs font-medium text-navy text-center leading-tight min-h-[2rem] flex items-start justify-center"><%= t(step_key) %></p>
         </div>
         <% if i < steps.size - 1 %>
           <div class="hidden md:flex flex-1 items-center -mx-2" style="margin-top: 1.25rem;">
