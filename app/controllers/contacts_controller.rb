@@ -48,15 +48,15 @@ class ContactsController < ApplicationController
 
     html_body = <<~HTML
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
-        <div style="background-color: #0A1628; padding: 24px 32px; border-radius: 8px 8px 0 0;">
+        <div style="background-color: #0F2440; padding: 24px 32px; border-radius: 8px 8px 0 0;">
           <h1 style="color: #ffffff; font-size: 20px; margin: 0;">Jason Bourmount</h1>
           <p style="color: rgba(255,255,255,0.6); font-size: 13px; margin: 4px 0 0;">New Contact Inquiry</p>
         </div>
         <div style="padding: 32px; background: #ffffff; border: 1px solid #f0f0f0;">
-          <h2 style="color: #0A1628; font-size: 18px; margin: 0 0 20px;">Inquiry Details</h2>
+          <h2 style="color: #0F2440; font-size: 18px; margin: 0 0 20px;">Inquiry Details</h2>
           #{details.map { |d| "<p style='margin: 8px 0; font-size: 14px; color: #333;'>#{d}</p>" }.join}
           <hr style="border: none; border-top: 1px solid #f0f0f0; margin: 20px 0;">
-          <h3 style="color: #0A1628; font-size: 15px; margin: 0 0 12px;">Message</h3>
+          <h3 style="color: #0F2440; font-size: 15px; margin: 0 0 12px;">Message</h3>
           <div style="background-color: #f8f9fa; border-radius: 6px; padding: 16px; color: #333; font-size: 14px; line-height: 1.6; white-space: pre-wrap;">#{ERB::Util.html_escape(p[:message])}</div>
           <p style="margin-top: 20px; font-size: 13px; color: #888;">Reply to this email to respond to <strong>#{ERB::Util.html_escape(p[:name])}</strong>.</p>
         </div>
