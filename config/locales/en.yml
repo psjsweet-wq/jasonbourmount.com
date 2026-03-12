@@ -60,15 +60,12 @@ en:
     hero:
       title: "Your Trusted Cryogenic Solution Advisor"
       subtitle: ""
-      cta_products: "Explore Products"
-      cta_contact: "Contact Us"
     intro:
       label: "Who We Are"
       title: "Our Business, Our Representative"
       paragraph_1: "Jason Bourmount is an engineering company specializing in cryogenic technology. We provide comprehensive services, control system manufacturing and supply, and serve as the exclusive representative of world-class principals in the cryogenic field — Vanzetti Engineering in Korea and Japan, and MannTek in Korea. We help customers in industrial and marine industries operate more efficiently with trusted, high-quality solutions worldwide."
       paragraph_2: "We help shape a better future for industry and life."
       paragraph_3: "At Jason Bourmount, we build trusted partnerships to empower our valuable customers with reliable cryogenic solutions and automation technology."
-      paragraph_4: "As the exclusive representative of Vanzetti Engineering in Korea and Japan, and MannTek in Korea, we bridge world-class technology with local expertise."
       pillars:
         services:
           title: "Services"
@@ -81,7 +78,6 @@ en:
           description: "Exclusive representative of Vanzetti Engineering (KR/JP) and MannTek (KR)"
     partners:
       title: "Our Principals"
-      explore: "Explore Products"
       vanzetti:
         category: "Cryogenic Pumps"
         partner_scope: "Exclusive Representative in Korea and Japan"
@@ -136,7 +132,6 @@ en:
       proven:
         title: "Proven Track Record"
         description: "Successfully delivered projects across marine FGSS, LNG bunkering, and industrial cryogenic applications since 2017."
-    explore_products: "Explore Products"
     lineup:
       title: "Product Lineup"
     vanzetti:
@@ -307,9 +302,6 @@ en:
         description: "After-sales service and technical support for customers in the United States and across Europe. On-site commissioning, maintenance, and spare parts supply for installed equipment worldwide."
     expertise:
       title: "Domain Expertise"
-      fgss:
-        title: "LNG FGSS"
-        description: "Fuel Gas Supply Systems for LNG-powered vessels"
       pumps:
         title: "Cryogenic Pumps"
         description: "Submerged, reciprocating, and transfer pumps"
@@ -350,7 +342,6 @@ en:
       email: "sales@jasonbourmount.com"
       phone: "+82-51-782-1207"
       mobile: "+82-10-4321-1207"
-      hours: "Mon-Fri, 9:00 AM - 6:00 PM KST"
       location: "Busan, Korea"
     principals:
       title: "Our Principals"

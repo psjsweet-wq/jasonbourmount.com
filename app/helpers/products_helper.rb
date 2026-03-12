@@ -11,10 +11,6 @@ module ProductsHelper
 
   def product_text(product, field)
     value = product.dig(field.to_s)
-    if value.is_a?(Hash)
-      value[I18n.locale.to_s] || value["en"]
-    else
-      value
-    end
+    value.is_a?(Hash) ? value["en"] : value
   end
 end
