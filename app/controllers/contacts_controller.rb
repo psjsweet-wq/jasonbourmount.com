@@ -8,6 +8,12 @@ class ContactsController < ApplicationController
       return
     end
 
+    unless params[:privacy_consent].present?
+      flash.now[:error] = t("contact.form.privacy_required")
+      render :new, status: :unprocessable_entity
+      return
+    end
+
     if params[:name].present? && params[:email].present? && params[:message].present?
       begin
         send_inquiry_via_sendgrid(contact_params)

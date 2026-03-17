@@ -27,6 +27,9 @@ en:
     contact:
       title: "Contact"
       description: "Get in touch with Jason Bourmount for LNG cryogenic equipment inquiries, service requests, or technical support."
+    privacy:
+      title: "Privacy Policy"
+      description: "Privacy Policy for Jason Bourmount — how we collect, use, and protect your personal information."
   nav:
     about: "About"
     principals: "Principals"
@@ -37,13 +40,12 @@ en:
     tagline_1: "Your Trusted Cryogenic"
     tagline_2: "Solution"
     company: "Company"
-    products_title: "Products"
-    vanzetti: "Vanzetti Engineering"
-    manntek: "MannTek"
     contact_info: "Contact"
     email: "sales@jasonbourmount.com"
     phone: "+82-51-782-1207"
     mobile: "+82-10-4321-1207"
+    privacy_policy: "Privacy Policy"
+    email_notice: "Unauthorized collection of email addresses posted on this website using email harvesting programs or other technical means is prohibited and may be subject to penalties under the Information and Communications Network Act."
     copyright: "© 2026 Jason Bourmount. All rights reserved."
   breadcrumb:
     home: "Home"
@@ -334,6 +336,8 @@ en:
       product_control: "Control System"
       message: "Message"
       submit: "Send Inquiry"
+      privacy_consent_html: "I agree to the <a href='/privacy' class='underline text-ice-blue hover:text-ice-blue/80'>Privacy Policy</a> and consent to the collection and use of my personal information."
+      privacy_required: "You must agree to the Privacy Policy to submit your inquiry."
       response_time: "You will receive the reply soon."
       error: "Please fill in all required fields."
     info:
@@ -353,3 +357,46 @@ en:
       title: "Thank You!"
       message: "Your inquiry has been submitted successfully. You will receive the reply soon."
       back: "Back to Home"
+  privacy:
+    title: "Privacy Policy"
+    effective_date: "Effective Date: March 17, 2026"
+    intro: "Jason Bourmount (hereinafter \"the Company\") values your privacy and is committed to protecting your personal information in accordance with the Personal Information Protection Act (PIPA) of Korea."
+    section_1:
+      title: "1. Personal Information Collected"
+      description: "The Company collects the following personal information through the contact form on our website:"
+      items:
+        - "Name (required)"
+        - "Email address (required)"
+        - "Phone number (optional)"
+        - "Company name (optional)"
+        - "Country (optional)"
+        - "Inquiry details (required)"
+    section_2:
+      title: "2. Purpose of Collection"
+      description: "The collected personal information is used solely for the following purposes:"
+      items:
+        - "Responding to product and service inquiries"
+        - "Providing technical support and consultation"
+        - "Communicating about requested products or services"
+    section_3:
+      title: "3. Retention Period"
+      description: "Personal information is retained for 1 year from the date of collection and is securely destroyed thereafter. If you request deletion of your information, it will be destroyed without delay."
+    section_4:
+      title: "4. Third-Party Disclosure"
+      description: "The Company does not share, sell, or provide your personal information to third parties, except when required by law or with your explicit consent."
+    section_5:
+      title: "5. Your Rights"
+      description: "You have the right to:"
+      items:
+        - "Request access to your personal information"
+        - "Request correction of inaccurate information"
+        - "Request deletion of your personal information"
+        - "Withdraw your consent at any time"
+    section_6:
+      title: "6. Security Measures"
+      description: "The Company implements appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction."
+    section_7:
+      title: "7. Contact"
+      description: "For questions or requests regarding your personal information, please contact us:"
+      email: "Email: sales@jasonbourmount.com"
+      phone: "Phone: +82-51-782-1207"

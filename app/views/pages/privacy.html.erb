@@ -1,0 +1,48 @@
+<% meta_title t("meta.privacy.title") %>
+<% meta_description t("meta.privacy.description") %>
+
+<div data-controller="scroll-animation">
+
+<%# MINI HERO %>
+<section class="relative bg-gradient-to-br from-navy via-navy-light to-navy py-28 lg:py-36">
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+    <nav class="text-sm text-white/50 mb-6" aria-label="Breadcrumb">
+      <%= link_to t("breadcrumb.home"), root_path, class: "hover:text-white/80" %> /
+      <span class="text-white/70"><%= t("privacy.title") %></span>
+    </nav>
+    <h1 class="text-3xl lg:text-4xl font-bold text-white mb-3"><%= t("privacy.title") %></h1>
+    <p class="text-lg text-white/70"><%= t("privacy.effective_date") %></p>
+  </div>
+</section>
+
+<%# CONTENT %>
+<section class="py-16 lg:py-20 bg-white">
+  <div class="max-w-[800px] mx-auto px-4 sm:px-6">
+    <p class="text-gray-600 leading-relaxed mb-10" data-scroll-animation-target="item">
+      <%= t("privacy.intro") %>
+    </p>
+
+    <% (1..7).each do |i| %>
+      <div class="mb-10" data-scroll-animation-target="item">
+        <h2 class="text-xl font-bold text-navy mb-3"><%= t("privacy.section_#{i}.title") %></h2>
+        <p class="text-gray-600 leading-relaxed mb-3"><%= t("privacy.section_#{i}.description") %></p>
+        <% items = t("privacy.section_#{i}.items", default: nil) %>
+        <% if items.is_a?(Array) %>
+          <ul class="list-disc list-inside space-y-1 text-gray-600">
+            <% items.each do |item| %>
+              <li><%= item %></li>
+            <% end %>
+          </ul>
+        <% end %>
+        <% if i == 7 %>
+          <div class="mt-3 text-gray-600">
+            <p><%= t("privacy.section_7.email") %></p>
+            <p><%= t("privacy.section_7.phone") %></p>
+          </div>
+        <% end %>
+      </div>
+    <% end %>
+  </div>
+</section>
+
+</div>
