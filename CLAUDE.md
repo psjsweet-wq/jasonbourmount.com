@@ -6,7 +6,7 @@ Corporate brochure website for **Jason Bourmount** — exclusive Korean/Japanese
 - **MannTek** (Sweden, 1977) — LNG transfer systems, dry disconnect couplings
 
 ## Tech Stack
-- Ruby 3.4.8 + Rails 8.1.2
+- Ruby 3.4.13 + Rails 8.1.2
 - Tailwind CSS 4.x (`tailwindcss-rails` gem)
 - Hotwire (Turbo Drive + Stimulus)
 - **NO DATABASE** (`--skip-active-record`)
@@ -16,7 +16,7 @@ Corporate brochure website for **Jason Bourmount** — exclusive Korean/Japanese
 
 ## Ruby Environment
 - Ruby version manager: **rbenv**
-- Required Ruby: **3.4.8** (specified in `.ruby-version`)
+- Required Ruby: **3.4.13** (specified in `.ruby-version`)
 - Rails app directory: `jason_bourmount/`
 - All Ruby/Rails commands must run inside `jason_bourmount/`
 - Shell commands require rbenv initialization:
@@ -24,7 +24,7 @@ Corporate brochure website for **Jason Bourmount** — exclusive Korean/Japanese
 cd jason_bourmount && eval "$(rbenv init -)" && <command>
 ```
 - Server start: `bin/rails server -p 3000`
-- Do NOT use system Ruby (`/usr/bin/ruby` = 2.6) — always verify with `ruby --version` showing 3.4.8
+- Do NOT use system Ruby (`/usr/bin/ruby` = 2.6) — always verify with `ruby --version` showing 3.4.13
 
 ## Design System
 ```
