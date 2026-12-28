@@ -4,7 +4,7 @@ module ProductsHelper
       file = Rails.root.join("data", "products", "#{brand}.yml")
       return [] unless File.exist?(file)
 
-      data = YAML.load_file(file, permitted_classes: [Symbol])
+      data = YAML.load_file(file, permitted_classes: [ Symbol ])
       data&.fetch("products", []) || []
     end
   end
